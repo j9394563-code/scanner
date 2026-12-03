@@ -1,7 +1,57 @@
 {
-  "scanned_at": "2026-12-02T18:30:48.143600+00:00",
-  "total": 881,
+  "scanned_at": "2026-12-03T19:55:13.088947+00:00",
+  "total": 896,
   "items": [
+    {
+      "id": "scan_26073e7a172f",
+      "title": "Andes hantavirus: epidemiology and general information",
+      "title_de": "Andes-Hantavirus: Epidemiologie und allgemeine Informationen",
+      "link": "https://www.gov.uk/guidance/andes-hantavirus-epidemiology-and-general-information",
+      "published": "2026-12-03T09:30:07Z",
+      "source": "UKHSA",
+      "source_weight": 9,
+      "summary": "Guidance on the epidemiology, transmission, clinical features, diagnosis, management, travel advice and UK risk assessment of Andes hantavirus infection.",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "United Kingdom",
+        "lat": 55.38,
+        "lng": -3.44,
+        "match": "UK"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:01.623315+00:00"
+    },
+    {
+      "id": "scan_bc3717d82318",
+      "title": "When to suspect Andes hantavirus infection",
+      "title_de": "Wann ist eine Andes-Hantavirus-Infektion zu vermuten?",
+      "link": "https://www.gov.uk/guidance/when-to-suspect-andes-hantavirus-infection",
+      "published": "2026-12-03T09:30:06Z",
+      "source": "UKHSA",
+      "source_weight": 9,
+      "summary": "This guidance is for healthcare professionals and health protection teams on identifying and managing cases of Andes hantavirus (ANDV).",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:01.623818+00:00"
+    },
+    {
+      "id": "scan_d0afa1f63bb2",
+      "title": "Biological principles: assumptions about transmission and biology of Andes virus",
+      "title_de": "Biologische Prinzipien: Annahmen über die Übertragung und Biologie des Andes-Virus",
+      "link": "https://www.gov.uk/guidance/biological-principles-assumptions-about-transmission-and-biology-of-andes-virus",
+      "published": "2026-12-03T09:30:06Z",
+      "source": "UKHSA",
+      "source_weight": 9,
+      "summary": "Current knowledge and assumptions about the biology and transmission of Andes virus.",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:01.624195+00:00"
+    },
     {
       "id": "scan_21ac86af6c46",
       "title": "Investigan nuevo caso sospechoso de hantavirus en San Carlos; vinculado a otro confirmado días atrás - subrayado.com.uy",
@@ -20,7 +70,7 @@
     {
       "id": "scan_45f3fdf922be",
       "title": "Con un total de ocho contagios: Aumentan los casos de hantavirus en Ñuble y suman cuatro fallecidos en 2026 - Teletrece",
-      "title_de": "Insgesamt acht Infektionen: Die Zahl der Hantavirus-Fälle in Ñuble steigt und es gibt vier Todesfälle im Jahr 2026 – Teletrece",
+      "title_de": "Mit insgesamt acht Infektionen: Die Zahl der Hantavirus-Fälle in Ñuble steigt und es gibt vier Todesfälle im Jahr 2026 – Teletrece",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaFdnQ205dzRsU18wOWJRU0JwSnhtb3VMdWdER19WaHhVWEMzMzZGSEVyRHlXTmNKZFdSSzhkejBIdVhOUVNuVWVDdFBjbWN6TG5VRDdza3owdDl5YXdLaTlvazdWVERsRDhHcFBrU19CeFFjbUNNZGlDeDd1aGMxUU5SSWdHLWJXZ25NSmhscWtITVdMTmNYTGJtNlV6MGw4TTdpbTdodDlxdW9UdXpyQ2lUZDA5YTJldFFqeGdCV3JrdFlq?oc=5",
       "published": "Sun, 29 Nov 2026 19:35:05 GMT",
       "source": "Google News (ES)",
@@ -30,7 +80,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.472508+00:00"
+      "scanned_at": "2026-12-03T19:54:35.008766+00:00"
     },
     {
       "id": "scan_daffa58de8ca",
@@ -45,12 +95,12 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.469935+00:00"
+      "scanned_at": "2026-12-03T19:54:34.995986+00:00"
     },
     {
       "id": "scan_5e1c1a80fb11",
       "title": "Aumentan los casos de hantavirus en Ñuble: ya van ocho contagios y cuatro fallecidos en 2026 - ADN Radio",
-      "title_de": "Zunahme der Hantavirus-Fälle in Ñuble: Bereits acht Infektionen und vier Todesfälle im Jahr 2026 – ADN Radio",
+      "title_de": "Zahl der Hantavirus-Fälle in Ñuble steigt: Bereits acht Infektionen und vier Todesfälle im Jahr 2026 – ADN Radio",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbFZ5ZlpjTE82WjhHN2RVc3VoVE5wRFhoWEFzZGZUeVpXZ25OenJfWDdrRjlEdmZZX3RJUUU4ZUdjSjZMZE1kM3hXMldLWkJIYVNESk84ekZXdmVNYlhaWUFoWWk4VVpNZTZEQjFzSTdqYzZqQVNmZnlXY0lsTFplY3dveEVJODZvZGgtSndELWQ2clVXQllzM3BwaTNSYmVRbGdVWHVxUUEtbWsyd2g3YWJwSjFUSlpia04xTlFqcTk1ZkYtcUHSAdoBQVVfeXFMUFFvWkt0ZERqd212b2p6aHlBMHFpWWNBOXZrNVB6aHAyVVd0Sld1dG15M1NPZ0NMZWZHTHpvU0szSnVobHBkbk5LSjBER0Y4bTlMSlZlanljbWtDaDdZTHpiR2oyQmJYY3RtT2pJWFJ5dkg4T3ZJVE1QaWZKb0xYb0FwbS1uTWxWRlY5VktCbk5qeGVmWXdEUG9HeHI3WTA2QXpaQ2xaLXNDZGVReHEzMzA1LXd4RFludkQ4cjV2Q3JlODZfV2cyYk16bFdseWpqV1JraGx4TnNXdGc?oc=5",
       "published": "Fri, 27 Nov 2026 22:26:05 GMT",
       "source": "Google News (ES)",
@@ -60,7 +110,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.474540+00:00"
+      "scanned_at": "2026-12-03T19:54:35.022458+00:00"
     },
     {
       "id": "scan_a62392d43343",
@@ -320,7 +370,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.887485+00:00"
+      "scanned_at": "2026-12-03T19:54:32.127583+00:00"
     },
     {
       "id": "scan_446e50f3531a",
@@ -340,7 +390,7 @@
         "match": "Río Negro"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:25.032412+00:00"
+      "scanned_at": "2026-12-03T19:54:35.549883+00:00"
     },
     {
       "id": "scan_012e1a9fe341",
@@ -420,12 +470,12 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:22.594648+00:00"
+      "scanned_at": "2026-12-03T19:54:30.605791+00:00"
     },
     {
       "id": "scan_181dc2879030",
       "title": "Hantavirus en Argentina: hubo 112 casos en la última temporada y 44 fueron en la provincia de Buenos Aires - Perspectiva Sur",
-      "title_de": "Hantavirus in Argentinien: In der letzten Saison gab es 112 Fälle, davon 44 in der Provinz Buenos Aires – Perspectiva Sur",
+      "title_de": "Hantavirus in Argentinien: Es gab 112 Fälle in der letzten Saison und 44 davon in der Provinz Buenos Aires – Perspectiva Sur",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVkFZbkdPVktvYWpYUlpPTFo1Z1dWbGJDbmd0dlQ3T1JUMlBWWG5DX3QybldOZnNYVDFIWXpPLW5qejBKY1k2djJyUGw3TVNjNVBaSXZHZVA4N01wejA1a0FpRDY5eXNqeTU4TTkwa01manZwbXRxYjJuSWNEVUtwNzlIaG0taVNpckxGVHZFSm8wc0Utd0VhREhpZ2dUejZNZ3paaU9zRW0yQVRWakxmSVNmWGNMZS0xRDI5VmxDOERkeFJGdDQzVjk3STNPUjlDVDk4dUdaX28zVE1uemRDMQ?oc=5",
       "published": "Fri, 20 Nov 2026 04:27:17 GMT",
       "source": "Google News (ES)",
@@ -440,7 +490,7 @@
         "match": "Buenos Aires"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.467361+00:00"
+      "scanned_at": "2026-12-03T19:54:34.994369+00:00"
     },
     {
       "id": "scan_b67d4d0b86f0",
@@ -480,7 +530,7 @@
         "match": "Bariloche"
       },
       "safe_signal": false,
-      "scanned_at": "2026-11-28T02:14:16.598674+00:00"
+      "scanned_at": "2026-12-03T19:54:34.993404+00:00"
     },
     {
       "id": "scan_7e0293c10171",
@@ -500,7 +550,7 @@
     {
       "id": "scan_919fd84f6128",
       "title": "Bariloche registra un nuevo caso de hantavirus e investigan el origen del contagio - Infobae",
-      "title_de": "Bariloche verzeichnet einen neuen Fall von Hantavirus und untersucht die Ursache der Ansteckung – Infobae",
+      "title_de": "Bariloche verzeichnet einen neuen Fall von Hantavirus und untersucht die Herkunft der Ansteckung – Infobae",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQm9KN3ZMSWhVVGhaeDV3RHlBcFA3ZHVFOGgwVzZFdnhqYXZYOEZRNXdwazk3bkpGdERwVlZwTmNtMmU2SldFQmV5Zy10SzJmTmdWbndnaE5PNHBPR3AxV0dxazY1LUlOVTlQa3piZDQ1bHVRYkl4M2N5Vmx2UlRLdk9rUmZaUHJZZUMtdU9rdzFBRF9uVzQ0ZmRHUm5yT3VBTklyN25lZl90cXN6dXhnckZHa08yRG9Pdy1lUWVPV0Nwd9IB3AFBVV95cUxPcWw0ZzRKZXRVdlFTeHFxcHo5eW1SRHNrQVR6aWpuT29zTHJMWDJEVTRsMjMyQ05weTVpeTJHSHZjdmcyTFQxdVdhSnN2RWRBTVlQS0lCcHk0Xy1TV21BZE9PTmtMdnhDMzJPdVVFMmlJM0dNSXBLOEt1MjJIZHNHQ1p4eU1adXFzakl6dVV5bzN5aHliY2NSYkRDX3d1TGU5SVpXaTdEM0RwdUFiR2wyVHpYeWlVVlp0VTVmN0RtSnhvUEZRQTVhZmxMemtlVVJDQnhGN3BlWWVNampW?oc=5",
       "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "Google News (ES)",
@@ -515,7 +565,7 @@
         "match": "Bariloche"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.466979+00:00"
+      "scanned_at": "2026-12-03T19:54:34.991193+00:00"
     },
     {
       "id": "scan_a3f7f150132f",
@@ -535,7 +585,27 @@
         "match": "Bariloche"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.467759+00:00"
+      "scanned_at": "2026-12-03T19:54:34.993890+00:00"
+    },
+    {
+      "id": "scan_c43ee1ea280a",
+      "title": "Bariloche: detectaron un caso de hantavirus y el paciente permanece internado - Minutouno",
+      "title_de": "Bariloche: Es wurde ein Fall von Hantavirus festgestellt und der Patient bleibt im Krankenhaus – Minutouno",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbndzcmNfNWdIZjF3UUh5NUU2WXZSNVFGNG5JWm5mbXBGazE1TzNnNy16a05vdE1SanJtYkV0dTh0Z2pXcmh4YUt5MGpCUk9EakZJbDlzbWlQR3ZhaEotVTZZZ3M0MWNuaE1DUkVRUEl2NU1GX1dmUzNwNmhtNHZIRERUT0xqRmxjbk9kOXE0TEdCTjVYaTdMU2dYS19pOHpVYmFYeVpVOEJ6NFhDUEpYX3JscjJTS1RV0gG4AUFVX3lxTFBud3NyY181Z0hmMXdRSHk1RTZZdlI1UUY0bklabmZtcEZrMTVPM2c3LXprTm90TVJqcm1iRXR1OHRnaldyaHhhS3kwakJST0RqRklsOXNtaVBHdmFoSi1VNllnczQxY25oTUNSRVFQSXY1TUZfV2ZTM3A2aG00dkhERFRPTGpGbGNuT2Q5cTRMR0JONVhpN0xTZ1hLX2k4elViYVh5WlU4Qno0WENQSlhfcmxyMlNLVFU?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbndzcmNfNWdIZjF3UUh5NUU2WXZSNVFGNG5JWm5mbXBGazE1TzNnNy16a05vdE1SanJtYkV0dTh0Z2pXcmh4YUt5MGpCUk9EakZJbDlzbWlQR3ZhaEotVTZZZ3M0MWNuaE1DUkVRUEl2NU1GX1dmUzNwNmhtNHZIRERUT0xqRmxjbk9kOXE0TEdCTjVYaTdMU2dYS19pOHpVYmFYeVpVOEJ6NFhDUEpYX3JscjJTS1RV0gG4AUFVX3lxTFBud3NyY181Z0hmMXdRSHk1RTZZdlI1UUY0bklabmZtcEZrMTVPM2c3LXprTm90TVJqcm1iRXR1OHRnaldyaHhhS3kwakJST0RqRklsOXNtaVBHdmFoSi1VNllnczQxY25oTUNSRVFQSXY1TUZfV2ZTM3A2aG00dkhERFRPTGpGbGNuT2Q5cTRMR0JONVhpN0xTZ1hLX2k4elViYVh5WlU4Qno0WENQSlhfcmxyMlNLVFU?oc=5\" target=\"_blank\">Bariloche: detectaron un cas",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "Argentina",
+        "lat": -41.13,
+        "lng": -71.31,
+        "match": "Bariloche"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:34.994830+00:00"
     },
     {
       "id": "scan_53d4dbb33524",
@@ -560,7 +630,7 @@
     {
       "id": "scan_b05591ae8dcc",
       "title": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
-      "title_de": "Analyse findet keinen eindeutigen Zusammenhang zwischen dem Hantavirus, das den Ausbruch auf dem Kreuzfahrtschiff verursacht hat, und dem Stamm des Ausbruchs in Argentinien – CIDRAP",
+      "title_de": "Analyse findet keinen eindeutigen Zusammenhang zwischen dem Hantavirus, das den Ausbruch auf dem Kreuzfahrtschiff verursacht hat, und dem Ausbruchsstamm in Argentinien – CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUC12X1hQMnNsV1hGY0l2TW9tQ2JlWnNIZFVVaFVNR3RDeHFVRWFjMEdmclAyb2VOaW5KQWYzS3NTNjBVWVVMQmEzT2NJSDdONEJVQ3FZYlMySDRoeGFEMk1rX3U0bVRlaGFSbUFVTGZxZVlTcDVOTGhIc3Eyd2FhUDFGemo5cUE3WXYzVTI1TzdUT2tCRWdtcWdrcWxqNDA3eDBNNlFfajM2cDNuTXFpWFRGMXN3ZjVjSm84NHg5MA?oc=5",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT",
       "source": "Google News (EN)",
@@ -575,7 +645,7 @@
         "match": "Argentina"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.897490+00:00"
+      "scanned_at": "2026-12-03T19:54:30.604575+00:00"
     },
     {
       "id": "scan_ae7423c3a978",
@@ -658,6 +728,41 @@
       "scanned_at": "2026-11-19T00:59:38.306438+00:00"
     },
     {
+      "id": "scan_6a5829c80ba9",
+      "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
+      "title_de": "Übertragung von Hantavirus von Mensch zu Mensch auf Kreuzfahrtschiff bestätigt – Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5\" target=\"_blank\">Human-to-human hantavirus spread confirmed on cruise ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medical Xpress</font>",
+      "status": "confirmed",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:30.615240+00:00"
+    },
+    {
+      "id": "scan_bda1914dfe0d",
+      "title": "Qué es el \"caso 13\": confirman que el hantavirus que generó una alerta sanitaria mundial salió de la Argentina - Lmneuquen.com",
+      "title_de": "Was ist der „Fall 13“? Es wird bestätigt, dass das Hantavirus, das einen weltweiten Gesundheitsalarm auslöste, aus Argentinien stammt – Lmneuquen.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYW1TeWtIMW16MDNxWGs4WHJpSEI3NGhSNGRNdE5yNUNpNnVYeFcycEdOWm1FTlpUOHZ4Q2lxaUgxQ2YtVmVDZ2hxY09Ca285bHhkblNBUHJWNTFMaFNrUHhZcFJCcDJ4RzhfQVU0WU04OTA5Tmk3UnNGRkRXSWllMURzakhvRTJaQnBLekJ0NnVhbkFjS2ZrSlpmNEdwb3VpQnU0Umk3blNkTHVyNlFmNUI0M1Z2enVNNEE5QTlmeDUtcm4taVhSSmhNMUMyd3Fxa3JTd2xSbGJIZHpVd25idVVZc9IB6AFBVV95cUxQdVh1a251MVZWU0RvS2tmWHdTTEQzUmRXX0d4R3NrY3FhdXdRVEwyRXVLckZhbnRTempsejljRTNpdTVwc0xWR01pV0FiVk9kWXlsMmNrUzVOWVRleGZ0MlIxLUVWenEzd1EtY3BOZmhSSUJZZzh6M0dTUkR0ZDNHNkhRbTFmaTlIN0N1aGVsc0xlUXFoZlAwQzdxWEFNVnE2SmlsekI2MTQ4YUFSeWh5Zjc4c3JBU19Rb1ExVXpqSFVHdUJtUkRPZ0dnZkYtbEpyOHdvQzdUZ3NkOGxoQVo1NkRKekpjSE4w?oc=5",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYW1TeWtIMW16MDNxWGs4WHJpSEI3NGhSNGRNdE5yNUNpNnVYeFcycEdOWm1FTlpUOHZ4Q2lxaUgxQ2YtVmVDZ2hxY09Ca285bHhkblNBUHJWNTFMaFNrUHhZcFJCcDJ4RzhfQVU0WU04OTA5Tmk3UnNGRkRXSWllMURzakhvRTJaQnBLekJ0NnVhbkFjS2ZrSlpmNEdwb3VpQnU0Umk3blNkTHVyNlFmNUI0M1Z2enVNNEE5QTlmeDUtcm4taVhSSmhNMUMyd3Fxa3JTd2xSbGJIZHpVd25idVVZc9IB6AFBVV95cUxQdVh1a251MVZWU0RvS2tmWHdTTEQzUmRXX0d4R3NrY3FhdXdRVEwyRXVLckZhbnRTempsejljRTNpdTVwc0xWR01pV0FiVk9kWXlsMmNrUzVOWVRleGZ0MlIxLUVWenEzd1EtY3BOZmhSSUJZZzh6M0dTUkR0ZDNHNkhRbTFmaTlIN0N1aGVsc0xlUXFoZlAwQzdxWEFNVnE2SmlsekI2MTQ4YUFSeWh5Zjc4c3",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "Argentina",
+        "lat": -38.42,
+        "lng": -63.62,
+        "match": "Argentina"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:34.992882+00:00"
+    },
+    {
       "id": "scan_2ae0dbc64e6a",
       "title": "Dos estudios rastrean hasta la Patagonia el brote de hantavirus del crucero MV Hondius - La Web de la Salud",
       "title_de": "Zwei Studien führen den Hantavirus-Ausbruch auf dem Kreuzfahrtschiff MV Hondius bis nach Patagonien zurück – La Web de la Salud",
@@ -691,41 +796,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-01T23:33:23.778160+00:00"
-    },
-    {
-      "id": "scan_6a5829c80ba9",
-      "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
-      "title_de": "Übertragung von Hantavirus von Mensch zu Mensch auf Kreuzfahrtschiff bestätigt – Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5\" target=\"_blank\">Human-to-human hantavirus spread confirmed on cruise ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medical Xpress</font>",
-      "status": "confirmed",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:20.743328+00:00"
-    },
-    {
-      "id": "scan_bda1914dfe0d",
-      "title": "Qué es el \"caso 13\": confirman que el hantavirus que generó una alerta sanitaria mundial salió de la Argentina - Lmneuquen.com",
-      "title_de": "Was ist der „Fall 13“? Es wird bestätigt, dass das Hantavirus, das eine weltweite Gesundheitswarnung auslöste, aus Argentinien stammt – Lmneuquen.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYW1TeWtIMW16MDNxWGs4WHJpSEI3NGhSNGRNdE5yNUNpNnVYeFcycEdOWm1FTlpUOHZ4Q2lxaUgxQ2YtVmVDZ2hxY09Ca285bHhkblNBUHJWNTFMaFNrUHhZcFJCcDJ4RzhfQVU0WU04OTA5Tmk3UnNGRkRXSWllMURzakhvRTJaQnBLekJ0NnVhbkFjS2ZrSlpmNEdwb3VpQnU0Umk3blNkTHVyNlFmNUI0M1Z2enVNNEE5QTlmeDUtcm4taVhSSmhNMUMyd3Fxa3JTd2xSbGJIZHpVd25idVVZc9IB6AFBVV95cUxQdVh1a251MVZWU0RvS2tmWHdTTEQzUmRXX0d4R3NrY3FhdXdRVEwyRXVLckZhbnRTempsejljRTNpdTVwc0xWR01pV0FiVk9kWXlsMmNrUzVOWVRleGZ0MlIxLUVWenEzd1EtY3BOZmhSSUJZZzh6M0dTUkR0ZDNHNkhRbTFmaTlIN0N1aGVsc0xlUXFoZlAwQzdxWEFNVnE2SmlsekI2MTQ4YUFSeWh5Zjc4c3JBU19Rb1ExVXpqSFVHdUJtUkRPZ0dnZkYtbEpyOHdvQzdUZ3NkOGxoQVo1NkRKekpjSE4w?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYW1TeWtIMW16MDNxWGs4WHJpSEI3NGhSNGRNdE5yNUNpNnVYeFcycEdOWm1FTlpUOHZ4Q2lxaUgxQ2YtVmVDZ2hxY09Ca285bHhkblNBUHJWNTFMaFNrUHhZcFJCcDJ4RzhfQVU0WU04OTA5Tmk3UnNGRkRXSWllMURzakhvRTJaQnBLekJ0NnVhbkFjS2ZrSlpmNEdwb3VpQnU0Umk3blNkTHVyNlFmNUI0M1Z2enVNNEE5QTlmeDUtcm4taVhSSmhNMUMyd3Fxa3JTd2xSbGJIZHpVd25idVVZc9IB6AFBVV95cUxQdVh1a251MVZWU0RvS2tmWHdTTEQzUmRXX0d4R3NrY3FhdXdRVEwyRXVLckZhbnRTempsejljRTNpdTVwc0xWR01pV0FiVk9kWXlsMmNrUzVOWVRleGZ0MlIxLUVWenEzd1EtY3BOZmhSSUJZZzh6M0dTUkR0ZDNHNkhRbTFmaTlIN0N1aGVsc0xlUXFoZlAwQzdxWEFNVnE2SmlsekI2MTQ4YUFSeWh5Zjc4c3",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "Argentina",
-        "lat": -38.42,
-        "lng": -63.62,
-        "match": "Argentina"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.469090+00:00"
     },
     {
       "id": "scan_a85168ee3c12",
@@ -813,6 +883,21 @@
       "scanned_at": "2026-11-22T11:40:49.248978+00:00"
     },
     {
+      "id": "scan_50b9864792cf",
+      "title": "Andes hantavirus outbreak examined by scientists through its genome - Le Monde.fr",
+      "title_de": "Ausbruch des Andes-Hantavirus von Wissenschaftlern anhand seines Genoms untersucht – Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU25LTmJRblo2UjE5VFZjekRRYWZoUlNFUThqXzBERDdDZTM5S2FfN0xycWlnaDRsejQzZnI0eUxaT2NTQlBkVEtxVi1SUnpXUWhxTU9zcWQwSUtaV1N0WjRKN2JrSmZRZERwU1RrTkRiRGNxWlo2bDlsLWFSQmV5MHBQN0ExR3BkU2NUMF9IdjJCd3I5aXVpWVpUUFA5dDdrV0hBTHR6ZlhiMUllRUQxazVPenVSQkszdUQxOExHU2ZnY2lqZnlrTXVIMkVKNVJ0d2c?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU25LTmJRblo2UjE5VFZjekRRYWZoUlNFUThqXzBERDdDZTM5S2FfN0xycWlnaDRsejQzZnI0eUxaT2NTQlBkVEtxVi1SUnpXUWhxTU9zcWQwSUtaV1N0WjRKN2JrSmZRZERwU1RrTkRiRGNxWlo2bDlsLWFSQmV5MHBQN0ExR3BkU2NUMF9IdjJCd3I5aXVpWVpUUFA5dDdrV0hBTHR6ZlhiMUllRUQxazVPenVSQkszdUQxOExHU2ZnY2lqZnlrTXVIMkVKNVJ0d2c?oc=5\" target=\"_blank\">Andes hantavirus outbreak examined by scientists through its genome</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Le Monde.fr</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:31.368629+00:00"
+    },
+    {
       "id": "scan_04544fb7d79c",
       "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak - Science | AAAS",
       "title_de": "Die langfristige lokale Verbreitung einer Andesvirus-Linie in Nordpatagonien steht im Zusammenhang mit dem Ausbruch auf der M/V Hondius – Science | AAAS",
@@ -881,21 +966,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-02T18:30:09.524467+00:00"
-    },
-    {
-      "id": "scan_50b9864792cf",
-      "title": "Andes hantavirus outbreak examined by scientists through its genome - Le Monde.fr",
-      "title_de": "Ausbruch des Andes-Hantavirus von Wissenschaftlern anhand seines Genoms untersucht – Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU25LTmJRblo2UjE5VFZjekRRYWZoUlNFUThqXzBERDdDZTM5S2FfN0xycWlnaDRsejQzZnI0eUxaT2NTQlBkVEtxVi1SUnpXUWhxTU9zcWQwSUtaV1N0WjRKN2JrSmZRZERwU1RrTkRiRGNxWlo2bDlsLWFSQmV5MHBQN0ExR3BkU2NUMF9IdjJCd3I5aXVpWVpUUFA5dDdrV0hBTHR6ZlhiMUllRUQxazVPenVSQkszdUQxOExHU2ZnY2lqZnlrTXVIMkVKNVJ0d2c?oc=5",
-      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU25LTmJRblo2UjE5VFZjekRRYWZoUlNFUThqXzBERDdDZTM5S2FfN0xycWlnaDRsejQzZnI0eUxaT2NTQlBkVEtxVi1SUnpXUWhxTU9zcWQwSUtaV1N0WjRKN2JrSmZRZERwU1RrTkRiRGNxWlo2bDlsLWFSQmV5MHBQN0ExR3BkU2NUMF9IdjJCd3I5aXVpWVpUUFA5dDdrV0hBTHR6ZlhiMUllRUQxazVPenVSQkszdUQxOExHU2ZnY2lqZnlrTXVIMkVKNVJ0d2c?oc=5\" target=\"_blank\">Andes hantavirus outbreak examined by scientists through its genome</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Le Monde.fr</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:22.598895+00:00"
     },
     {
       "id": "scan_c4a100307b91",
@@ -1015,7 +1085,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:22.597144+00:00"
+      "scanned_at": "2026-12-03T19:54:30.610133+00:00"
     },
     {
       "id": "scan_193b06f81969",
@@ -1135,7 +1205,7 @@
         "match": "São Paulo"
       },
       "safe_signal": false,
-      "scanned_at": "2026-11-26T08:46:06.060215+00:00"
+      "scanned_at": "2026-12-03T19:54:32.135570+00:00"
     },
     {
       "id": "scan_d588e558ce9c",
@@ -1245,7 +1315,7 @@
     {
       "id": "scan_12375f6e7c03",
       "title": "SP registra quatro casos de hantavirose em 2026; letalidade é de 51% - CNN Brasil",
-      "title_de": "SP registra quatro casos de hantavirose em 2026; letalidade é de 51 % – CNN Brasil",
+      "title_de": "SP registra quatro casos de hantavirose em 2026; letalidade é de 51 % - CNN Brasil",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMW1rZ21pang5bnc5WUk1SG5ZenYzSWtrNXMyeU1uMG9WZ25rX01qMlA1cGVYRFFLYjNObTdkUFVhcExFMldFRF9YY3NBUUdIUVdGV2NTMXk4SzNBOVVXWWxDU1p2Sm9XYV9YWDdHWWszNTBGME1DNkIxQWMzN1pLcjB0VC1wVUx1S1RIZ2VKMVpaMzFHSGlMYlJjTlMzNXZqaW1CSA?oc=5",
       "published": "Wed, 28 Oct 2026 07:00:00 GMT",
       "source": "Google News (PT)",
@@ -1260,7 +1330,7 @@
         "match": "Brasil"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:10.147675+00:00"
+      "scanned_at": "2026-12-03T19:54:35.996426+00:00"
     },
     {
       "id": "scan_24b652ac22e9",
@@ -1345,7 +1415,7 @@
     {
       "id": "scan_c5e0230c0015",
       "title": "São Paulo registra quatro casos de hantavirose em 2026: conheça o quadro - Assine Abril",
-      "title_de": "São Paulo verzeichnet vier Fälle von Hantavirus im Jahr 2026: Ein Überblick – Assine Abril",
+      "title_de": "São Paulo verzeichnet vier Fälle von Hantavirus im Jahr 2026: Ein Überblick – Abonnieren Sie Abril",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMExCTVBGdVRJd185RGRoWVJhU21kbjFTLWhpSFU5ZUtJdFFaSW9mVkV2TmNXZFp1N0Z5TEdDU3IxRlRwQTdxa2ZieGREbXpfcmhqS3V4YW0yazJlaGx3WGNnQ2FNLXVweUFXaVVva2Q2TF9remtyNms4WDhLbHJkNEE1R1pNRHNfRGxKSU0tY1R2OTl6YmV2R0lyMEx4NjkxVVMyTkx6LS1Ybzd4?oc=5",
       "published": "Tue, 27 Oct 2026 07:00:00 GMT",
       "source": "Google News (PT)",
@@ -1360,7 +1430,7 @@
         "match": "São Paulo"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:10.151103+00:00"
+      "scanned_at": "2026-12-03T19:54:36.024916+00:00"
     },
     {
       "id": "scan_e66f3cc8a329",
@@ -1450,7 +1520,7 @@
         "match": "Chubut"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.486063+00:00"
+      "scanned_at": "2026-12-03T19:54:35.014343+00:00"
     },
     {
       "id": "scan_6687a6bb298c",
@@ -1490,7 +1560,7 @@
     {
       "id": "scan_3039c24c3593",
       "title": "Confirman tres casos de hantavirus en una misma familia de la Patagonia, con contagio por contacto estrecho - Lmneuquen.com",
-      "title_de": "Es wurden drei Fälle von Hantavirus in einer Familie in Patagonien bestätigt, die durch engen Kontakt übertragen wurden – Lmneuquen.com",
+      "title_de": "Bestätigung von drei Fällen von Hantavirus in derselben Familie in Patagonien, mit Ansteckung durch engen Kontakt – Lmneuquen.com",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU2d2LWIzSFExdHFpc3gwN1V0Tk1RTnBWZm5HUENLeGI3Nm5ad19vV0dIM2RQbUU1ZUdyNXJ1andaampxN21Wc0lxVXdudU1Kczh6bTRpMFpYeS16ejJ5a0JwcnJaZlo3VmlCOHNFX2dOMXEtV0c1NjVYeHJ3VFFWd3JvNnlwVlZ6aWo5VG9rMmhXY0UyamVxY3laOFAyS2tpNGRmZnc3QXduY3ZHWkxqeWdlMFA2RzdsYnhZbV9idWFIVXZmUlY2b2ZoTGJGajjSAdQBQVVfeXFMUFRrWkllSnF6dDN2QWNKU1BIOHUtLVduZDZYTENROEtOTWJsYm8zRHBqYWpHYkYyV0daRW54YnEtV1VGOFIzQ2kxblFJU0NKUUo0Q0ZGNWFNdnlkX0ZhRTRfcFcxSlRVM1ZhbllRSTJ5Z3c4UU51NExHYWFLdU52VUlpdVV5R2NEeFN0Y2UwV1c0SVBTOHoySE04ekpKeGtmdVViRV93dGIzOG1wVXlNMExVR1I5cnI1WUt2QkhOTmgyV1hkdWFUMXFrbl9LNzRMcVlwb0I?oc=5",
       "published": "Wed, 21 Oct 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -1505,12 +1575,12 @@
         "match": "Patagoni"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.477845+00:00"
+      "scanned_at": "2026-12-03T19:54:35.007511+00:00"
     },
     {
       "id": "scan_51575e0d8d8a",
       "title": "Informe Final de Hantavirus Temporada 2025-2026 en Argentina - Atlas Global de Riesgo",
-      "title_de": "Abschlussbericht zum Hantavirus in der Saison 2025–2026 in Argentinien – Atlas Global de Riesgo",
+      "title_de": "Abschlussbericht zum Hantavirus in der Saison 2025–2026 in Argentinien – Atlas Global de Riesgo",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcV96RUI4U2c5V19aT2JncWh6VmcwaUxvUnhtbWdjMnV6dzhsdWdrS1RQMWRBUUNCMjd2T25oUE9HbWw0Mk91WXpKbk9MYjF5SUgzZ0xJZGhXQVJHRUxTdGZOSEN5YUdMdi15UFY2SVltMUJ1Y1F3S29TVi13MkhoaFlBM3VudWxEaEtfbDNJekp4Q2M?oc=5",
       "published": "Wed, 21 Oct 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -1525,7 +1595,7 @@
         "match": "Argentina"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.497438+00:00"
+      "scanned_at": "2026-12-03T19:54:35.026321+00:00"
     },
     {
       "id": "scan_b4f7215bbaf7",
@@ -1632,22 +1702,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.484922+00:00"
-    },
-    {
-      "id": "scan_0d8c814ac6ab",
-      "title": "Hantavirus: 112 casos en el país en la temporada 2025-2026 - Diario El Norte - San Nicolás",
-      "title_de": "Hantavirus: 112 Fälle im Land in der Saison 2025–2026 – Diario El Norte – San Nicolás",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhJb0RoVWxYX1M4ZFdjMmF2ZlhrQk84RmFNOHQtQ2JqYmFXbkRjcVBlYjgwRVNycWI5TGx6eVA5dlVJdndZUFAtVmh3WGotMldqdFZVN3o4Q1BrTGFjUVhha0pZdkNZamFEQ3NKcTY2TTNrWGs3TFVGdXNqR19SZHppZFI2UnUwQVBwcmdoUlg?oc=5",
-      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhJb0RoVWxYX1M4ZFdjMmF2ZlhrQk84RmFNOHQtQ2JqYmFXbkRjcVBlYjgwRVNycWI5TGx6eVA5dlVJdndZUFAtVmh3WGotMldqdFZVN3o4Q1BrTGFjUVhha0pZdkNZamFEQ3NKcTY2TTNrWGs3TFVGdXNqR19SZHppZFI2UnUwQVBwcmdoUlg?oc=5\" target=\"_blank\">Hantavirus: 112 casos en el país en la temporada 2025-2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario El Norte - San Nicolás</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.485805+00:00"
+      "scanned_at": "2026-12-03T19:54:35.012735+00:00"
     },
     {
       "id": "scan_2aa1f53cd96d",
@@ -1667,12 +1722,12 @@
         "match": "Argentina"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.490196+00:00"
+      "scanned_at": "2026-12-03T19:54:35.016538+00:00"
     },
     {
       "id": "scan_1f1aa3217f99",
       "title": "Confirman caso de hantavirus en Panamá y autoridades descartan relación con el terremoto de 7.5 - Infobae",
-      "title_de": "Bestätigter Fall von Hantavirus in Panama und Behörden schließen Zusammenhang mit dem Erdbeben der Stärke 7,5 aus – Infobae",
+      "title_de": "Bestätigung eines Hantavirus-Falls in Panama und die Behörden schließen einen Zusammenhang mit dem Erdbeben der Stärke 7,5 aus – Infobae",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcVZ1amtxQWFPa1NUaTZ3MnBYd2pFYkZwSXdLSUFSV3hINFFkbFhyamdVWkJ6NXFJZEtTblk0ckxJQUFjOXk1aWdWcGhYc0xFcHlLSGdSN3BHQW45aE9MaXJtODhpUnZ1bVVUNjM3ei05MVFUY25kX0xMeEhEWUpmRUMtMFQxZ0J2TzlHakFhUjBRRE9aMUp0WGRXeDVBRDFqZzRrR1FrdGFNU3AzaHVIaG9pRnFpWUlCeENLbWQ1WDM5TGltWjdhU1E4YnEyT1ZEYzE00gHuAUFVX3lxTE45VVFMdllYZ2lYa3h1N1R5LU5Nazd0QjRfcmNGR0pJdWh2MmszV1BzRjB2Qkk4T2N4Q2liMXBQQld1QVA1UG5aQVdVdkk1Y25CTjNHNnFQUnNNRy0zeURMZG1qYzl6SzRZNlUwRFpaRGRRT2F2OWRmeFVKeEdyVDRadDFrNmppdldPVnM1bnhFak1RYkpUcWhCM0JHbVVfYTByRW1hdUg0OW41aEcwNnY4MHVrM1dlXzRLVWI4TXZiOTQyODNFaklNMklLSVd4NlNEWWdDaENTRUJSdzBrNi1zdmgyaFVuQjdKcEc2d0E?oc=5",
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -1682,7 +1737,22 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.493731+00:00"
+      "scanned_at": "2026-12-03T19:54:35.020895+00:00"
+    },
+    {
+      "id": "scan_0d8c814ac6ab",
+      "title": "Hantavirus: 112 casos en el país en la temporada 2025-2026 - Diario El Norte - San Nicolás",
+      "title_de": "Hantavirus: 112 Fälle im Land in der Saison 2025–2026 – Diario El Norte – San Nicolás",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhJb0RoVWxYX1M4ZFdjMmF2ZlhrQk84RmFNOHQtQ2JqYmFXbkRjcVBlYjgwRVNycWI5TGx6eVA5dlVJdndZUFAtVmh3WGotMldqdFZVN3o4Q1BrTGFjUVhha0pZdkNZamFEQ3NKcTY2TTNrWGs3TFVGdXNqR19SZHppZFI2UnUwQVBwcmdoUlg?oc=5",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhJb0RoVWxYX1M4ZFdjMmF2ZlhrQk84RmFNOHQtQ2JqYmFXbkRjcVBlYjgwRVNycWI5TGx6eVA5dlVJdndZUFAtVmh3WGotMldqdFZVN3o4Q1BrTGFjUVhha0pZdkNZamFEQ3NKcTY2TTNrWGs3TFVGdXNqR19SZHppZFI2UnUwQVBwcmdoUlg?oc=5\" target=\"_blank\">Hantavirus: 112 casos en el país en la temporada 2025-2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario El Norte - San Nicolás</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-01T04:52:24.485805+00:00"
     },
     {
       "id": "scan_21146a04a1c7",
@@ -2072,7 +2142,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:20.736667+00:00"
+      "scanned_at": "2026-12-03T19:54:30.624315+00:00"
     },
     {
       "id": "scan_78485993b95f",
@@ -2102,7 +2172,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.499397+00:00"
+      "scanned_at": "2026-12-03T19:54:35.029570+00:00"
     },
     {
       "id": "scan_6e4fd9190d8f",
@@ -2157,7 +2227,7 @@
     {
       "id": "scan_927d7548065c",
       "title": "45 people quarantined after hantavirus case detected in France - Anadolu Ajansı",
-      "title_de": "45 Personen nach Feststellung eines Hantavirus-Falls in Frankreich unter Quarantäne gestellt – Anadolu Ajansı",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0tFdm9OZ3pNRk5HTVdkbWlsNUpaSUttVElHeDJsNS15aVp6S214YldocjZkZjJ4VWxub05JTGpTZHpaOU56aFJrRHotek9LWUk4d3hldzBYeFlGMzcyek5LLVg5VVlsU0FxVUJiSW43N3JyaDhEWF9teUQ2a1otWE5IODBINzVNQ2VidkhEVXVjMWNydm9pTWdic0hTRDY5c1JVM2lR?oc=5",
       "published": "Mon, 07 Sep 2026 07:00:00 GMT",
       "source": "Google News (EN)",
@@ -2172,7 +2242,7 @@
         "match": "France"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.931348+00:00"
+      "scanned_at": "2026-12-03T19:54:32.132052+00:00"
     },
     {
       "id": "scan_fa03123eabd3",
@@ -2284,7 +2354,7 @@
     {
       "id": "scan_54b968a1c87a",
       "title": "Confirman un segundo caso de hantavirus en la zona rural de Aluminé - Neuquen Informa",
-      "title_de": "Bestätigung eines zweiten Hantavirus-Falls im ländlichen Gebiet von Aluminé – Neuquen Informa",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2xFeS0xODJOQk5JZjBCMFktZUZvRXlTZ3oxY1JzVGUxZlNVRnFJdzEyc21vdDd5YmdFWmhOTk5SWDRGUVZlQlNNR1g2aEl2RkhiQTNqVFBrWDIxeWdtTlNobUdPcy0xSGFiVTJGTXZ5WkJMN1FNbW5CMUo1a3RpbGNEX0FsT2IwcTlTNzJoYnpTOFdQTWdRaFZfeEk4TnBSd0xhNzBnd0ZHVlllMWJjc1FnUVFYU2pQYmZyWWxzWXotbE8tSDhz0gHMAUFVX3lxTE1udmZDUjJQZTRFUTcxaHRTN3JNbDRnZmhoa3M2OGE5Z1lYWE1Kd3dRWWliem1jVy1HSk42MWJHR0hxdE5rZEdsZE1qS05uck1kalJmU0lFaDBHY3RsVmJEU2tvTzZXYjFyb2QzY2lDRXBQNVZGNkl0U0tRUl9BV2ttUzNvR0wyaUQ4dFhuRmp5bGdWaHlxSG4xMVl5MjRHWlZ5LW5RdTRiMVk2bFBXS25aT2JubkZMM0l1SE1BMHFFV3ZxS1FLbmZVZlZmQw?oc=5",
       "published": "Thu, 03 Sep 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -2294,12 +2364,12 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.471184+00:00"
+      "scanned_at": "2026-12-03T19:54:34.997541+00:00"
     },
     {
       "id": "scan_ee83c2d30bb4",
       "title": "Alerta por un nuevo caso de transmisión humana de hantavirus en Neuquén: más aislados - La Nación",
-      "title_de": "Warnung vor einem neuen Fall von Hantavirus-Übertragung zwischen Menschen in Neuquén: Mehr Personen in Quarantäne – La Nación",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODY1bEJLYnVRNGh6cWtGN1U2SWw5VU1kR0t3OXBNZDlLNTdkQXduc18yMzR0aFRtOUl5a1lhQS1lWEJhMXJKZlRPNHpSM2RCYkczZ0t5ajN0ekxCUk8ybGdibjd3SWRRT3VYMkllMm9SZXlfVGxmbGFxVlZMWjM2TWR1eDJjejAyelN2VWJMSUtxM1ZSVmNVb2VUU0E5ck5kZVBzQld3Z2t0aTFGNDBGQW1xWTEydzlseThYckN0aUJ5MEdXelhEenU0M19KTzg?oc=5",
       "published": "Thu, 03 Sep 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -2314,12 +2384,12 @@
         "match": "Neuquén"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.471541+00:00"
+      "scanned_at": "2026-12-03T19:54:34.997996+00:00"
     },
     {
       "id": "scan_6408337063a2",
       "title": "Neuquén confirmó un segundo caso de hantavirus y detectó transmisión humana - Infobae",
-      "title_de": "Neuquén bestätigt einen zweiten Fall von Hantavirus und stellt menschliche Übertragung fest – Infobae",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEJDa21jVEpBSkd1bDhGYUUybDlpV1RINXR3alp2YmpjcGlFejFENER2ZV9vdkVvN0dmVXdNblhfNzdFR21uanlKbm1HY1pPM0Z1U1lSOTdTcGJzTzNSMkNveGNJaXRrQUZfUUdtdE5oOE1GRkFGSkYxSGVPeFQxZl9QT1lPU0JJbXJwM2kxMEY2RzZHLTU1bkEzRTZQS29mUHVTZ21FWHZfUHZLa2l1R3B6aUpnR1g30gHTAUFVX3lxTE5PVTVEdm1haTJaWnQ2SEo5TVJFdGcyRHZoRXBEeFNYVHFDSnJsVFNIa054Qk53ekl0dHlOcWVwaXV1UVF4TWZtTGgyR3d5aHItdzNxaWFVRFo0V0lzWTVCbWR4OFY1MnIxTHZpYWU0b000Z0t6X3E0bEphNnlaRTFmc25mYWlDVkxKNFEyTU9LSzBXSG5XTEZWclBldG4zOWdLYzQ0Q19iZUxrNGhnYWtEWDRLVklMc0paQXczVHZzQWROQ1ptbUdxN0RTcEFIbzhXQjg?oc=5",
       "published": "Thu, 03 Sep 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -2334,7 +2404,7 @@
         "match": "Neuquén"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.475891+00:00"
+      "scanned_at": "2026-12-03T19:54:35.000986+00:00"
     },
     {
       "id": "scan_737e27aab645",
@@ -2664,7 +2734,7 @@
     {
       "id": "scan_0a5c81fef6ed",
       "title": "International Response to 2026 Andes Virus Outbreak on Cruise Ship Highlights the Value of Cross-Border Scientific Networks, According to Newly Published Article - Mount Sinai",
-      "title_de": "Die internationale Reaktion auf den Ausbruch des Andes-Virus auf einem Kreuzfahrtschiff im Jahr 2026 unterstreicht den Wert grenzüberschreitender wissenschaftlicher Netzwerke, so ein kürzlich veröffentlichter Artikel – Mount Sinai",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNN1d4ZDhCQlJSbWJxejljS1VrSFk4dUtNTTFKODR5a2pFcGdVZFgwWnpmLWlQUmVrVGVNVzVZN1M4VkUxSkJZWXFhSy1pS2VZZTRPZm50ZXNoSVdjWGMxY21Pb3F5VDVYc3NwcERzbVRRM2preDZBSzVyRUhpQUpVWnVidkVWVDVvNUNiRElmLXFPWXVmSnRhRnJGeWJGeFIzeUZ2ZEd5c1JoUUhvQkQtMFk2TkI0ZWktdUhrX2hnNF9idnYyLVlmbVpQSXlYQkJQRkVLdEVSdmgyZ1JzcUxHeElWcUd0TTZaNklPY2ZaaFB5NWwyMEQtdlNBS0VqN01Sb09JdUE5MHlFdHQyZ3VKaktMUXFrUWVaX3FSNkU5UWczNGg0QlVJSE5KUEpaYXNO?oc=5",
       "published": "Sat, 22 Aug 2026 07:00:00 GMT",
       "source": "Google News (EN)",
@@ -2674,7 +2744,27 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:22.602927+00:00"
+      "scanned_at": "2026-12-03T19:54:30.645537+00:00"
+    },
+    {
+      "id": "scan_8d7ef8563941",
+      "title": "Hantavirus: The Lancet destaca la respuesta de Argentina y la cooperación científica internacional - Argentina.gob.ar",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUs0Q0t4UUQtaDU4b1BFWGZHTmg3RkVFdl8zTmFUQmtPZFFRX3dsTUZhek9pME1xeVRENnFvNjU2dWM1Q01sQlVxQ2Rob2k0cXBIQ0JhYUJ6WWlRVWpWOGU1ckhLcXF6QkxYZTNwTEdCcW1MSzNnUG1sVWlvbEYwZkVac3lVSWFUMEFTMzdyRUxMQ1AxWUlVZjc4ZHFncE1NYzRfMU1JNHlsTmFDai12WlVCZDZSMURU?oc=5",
+      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUs0Q0t4UUQtaDU4b1BFWGZHTmg3RkVFdl8zTmFUQmtPZFFRX3dsTUZhek9pME1xeVRENnFvNjU2dWM1Q01sQlVxQ2Rob2k0cXBIQ0JhYUJ6WWlRVWpWOGU1ckhLcXF6QkxYZTNwTEdCcW1MSzNnUG1sVWlvbEYwZkVac3lVSWFUMEFTMzdyRUxMQ1AxWUlVZjc4ZHFncE1NYzRfMU1JNHlsTmFDai12WlVCZDZSMURU?oc=5\" target=\"_blank\">Hantavirus: The Lancet destaca la respuesta de Argentina y la cooperación científica internacional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Argentina.gob.ar</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "Argentina",
+        "lat": -38.42,
+        "lng": -63.62,
+        "match": "Argentina"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.000540+00:00"
     },
     {
       "id": "scan_221d161dc6d5",
@@ -2695,26 +2785,6 @@
       },
       "safe_signal": false,
       "scanned_at": "2026-12-02T18:30:09.538192+00:00"
-    },
-    {
-      "id": "scan_8d7ef8563941",
-      "title": "Hantavirus: The Lancet destaca la respuesta de Argentina y la cooperación científica internacional - Argentina.gob.ar",
-      "title_de": "Hantavirus: The Lancet hebt die Reaktion Argentiniens und die internationale wissenschaftliche Zusammenarbeit hervor – Argentina.gob.ar",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUs0Q0t4UUQtaDU4b1BFWGZHTmg3RkVFdl8zTmFUQmtPZFFRX3dsTUZhek9pME1xeVRENnFvNjU2dWM1Q01sQlVxQ2Rob2k0cXBIQ0JhYUJ6WWlRVWpWOGU1ckhLcXF6QkxYZTNwTEdCcW1MSzNnUG1sVWlvbEYwZkVac3lVSWFUMEFTMzdyRUxMQ1AxWUlVZjc4ZHFncE1NYzRfMU1JNHlsTmFDai12WlVCZDZSMURU?oc=5",
-      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUs0Q0t4UUQtaDU4b1BFWGZHTmg3RkVFdl8zTmFUQmtPZFFRX3dsTUZhek9pME1xeVRENnFvNjU2dWM1Q01sQlVxQ2Rob2k0cXBIQ0JhYUJ6WWlRVWpWOGU1ckhLcXF6QkxYZTNwTEdCcW1MSzNnUG1sVWlvbEYwZkVac3lVSWFUMEFTMzdyRUxMQ1AxWUlVZjc4ZHFncE1NYzRfMU1JNHlsTmFDai12WlVCZDZSMURU?oc=5\" target=\"_blank\">Hantavirus: The Lancet destaca la respuesta de Argentina y la cooperación científica internacional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Argentina.gob.ar</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "Argentina",
-        "lat": -38.42,
-        "lng": -63.62,
-        "match": "Argentina"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.475513+00:00"
     },
     {
       "id": "scan_3f26e8c2e666",
@@ -2749,7 +2819,7 @@
     {
       "id": "scan_7fbc37574a7b",
       "title": "Hantavirus - NaTHNaC - Travel Health Pro",
-      "title_de": "Hantavirus – NaTHNaC – Travel Health Pro",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nT2h0TU50anBOeUdNbDBqZXFzc0FvTG1qQWNpTUxVbVlkRFlCaFprZG1xWVZSSDM5SndKakhBUTBqMmxrV3JKMW1halRIZVprNHhad0tTeWFOeEZySG9n?oc=5",
       "published": "Thu, 20 Aug 2026 07:36:59 GMT",
       "source": "Google News (EN)",
@@ -2759,7 +2829,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.902794+00:00"
+      "scanned_at": "2026-12-03T19:54:32.132783+00:00"
     },
     {
       "id": "scan_993d1e62b09f",
@@ -2942,24 +3012,9 @@
       "scanned_at": "2026-08-19T17:01:20.378396+00:00"
     },
     {
-      "id": "scan_fb1e3e24160d",
-      "title": "Información oficial sobre el caso de Hantavirus en la región - Neuquen Informa",
-      "title_de": "Offizielle Informationen zum Fall von Hantavirus in der Region – Neuquén Informa",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWVYNlprdEd0V0dEbnBMaGZDR1ZTQzRIcV9DY3FmX25iTHJfUDJpQjdobXRzekg1cjAxSlM4Nl81bHlqSHd1U182Y0pNSGo0ZHc3OHR0bExqNGsyaUZyQU5xdHdFc2kxZ0d2Z3lhdVdReGplcWtnUHhjQlNLVUhWUTcyTTdFcnRSNGJfLUN6TU5hX2o3d1FqYlV0c2JrNHU4dnpLX1lLZUJhZDFKTEdBbzdFNHh6WjFvMi1RdFlR0gHDAUFVX3lxTE5Bd2YtVU9rV3ZHS1BKVVRMcjBwVnVqdVVzcjBWRV9ER25EN3U5VkJRQ1d1ellVZHpFLWZxOUlzYmhzSTZQZEJWVTM4TVRjYVdQR09jRU51TGpDdjFkMVRjcGMtWHhsNzZvUkROYW01ak0td3pJenlVMkpTNFhvTlFGdmwwZ2pFVUxXUUZRbk16b2N4dmpPTkR1N1gtQUFMMmpXZWswMU1MekRCMDV1TGZjdllNSjg2ekt3UllBNzRMTHZlMA?oc=5",
-      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWVYNlprdEd0V0dEbnBMaGZDR1ZTQzRIcV9DY3FmX25iTHJfUDJpQjdobXRzekg1cjAxSlM4Nl81bHlqSHd1U182Y0pNSGo0ZHc3OHR0bExqNGsyaUZyQU5xdHdFc2kxZ0d2Z3lhdVdReGplcWtnUHhjQlNLVUhWUTcyTTdFcnRSNGJfLUN6TU5hX2o3d1FqYlV0c2JrNHU4dnpLX1lLZUJhZDFKTEdBbzdFNHh6WjFvMi1RdFlR0gHDAUFVX3lxTE5Bd2YtVU9rV3ZHS1BKVVRMcjBwVnVqdVVzcjBWRV9ER25EN3U5VkJRQ1d1ellVZHpFLWZxOUlzYmhzSTZQZEJWVTM4TVRjYVdQR09jRU51TGpDdjFkMVRjcGMtWHhsNzZvUkROYW01ak0td3pJenlVMkpTNFhvTlFGdmwwZ2pFVUxXUUZRbk16b2N4dmpPTkR1N1gtQUFMMmpXZWswMU1MekRCMDV1TGZjdllNSjg2ekt3UllBNzRMTHZlMA?oc=5\" target=\"_blank\">Infor",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.477082+00:00"
-    },
-    {
       "id": "scan_7f4ba07c7255",
       "title": "Confirman la muerte por hantavirus de un joven de 26 años en Neuquén - Página|12",
-      "title_de": "Bestätigung des Todes eines 26-jährigen Mannes in Neuquén durch Hantavirus – Página|12",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemxXM2R5cDFqc29nTlh5OWRqNVZ2VVdQWExFZ1JqV1dCem1zM2dJa2JrVU5jM2ozNFRfa3dkYlFhdjhfY1l5UnpFc2VmQW91TE1RTndmNmdxZWdFaEFpcVdiaFRkUjFmb1JNaUtFRFhuVjA5RVczcHFVRUFkdjFEaVdQX3pQMEExWUoxOFRFZUZlRXJqbEZDc3Y4NlY0NXVCTlItTFJPMzRvWHFs?oc=5",
       "published": "Wed, 19 Aug 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -2974,7 +3029,22 @@
         "match": "Neuquén"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.477373+00:00"
+      "scanned_at": "2026-12-03T19:54:34.998336+00:00"
+    },
+    {
+      "id": "scan_fb1e3e24160d",
+      "title": "Información oficial sobre el caso de Hantavirus en la región - Neuquen Informa",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWVYNlprdEd0V0dEbnBMaGZDR1ZTQzRIcV9DY3FmX25iTHJfUDJpQjdobXRzekg1cjAxSlM4Nl81bHlqSHd1U182Y0pNSGo0ZHc3OHR0bExqNGsyaUZyQU5xdHdFc2kxZ0d2Z3lhdVdReGplcWtnUHhjQlNLVUhWUTcyTTdFcnRSNGJfLUN6TU5hX2o3d1FqYlV0c2JrNHU4dnpLX1lLZUJhZDFKTEdBbzdFNHh6WjFvMi1RdFlR0gHDAUFVX3lxTE5Bd2YtVU9rV3ZHS1BKVVRMcjBwVnVqdVVzcjBWRV9ER25EN3U5VkJRQ1d1ellVZHpFLWZxOUlzYmhzSTZQZEJWVTM4TVRjYVdQR09jRU51TGpDdjFkMVRjcGMtWHhsNzZvUkROYW01ak0td3pJenlVMkpTNFhvTlFGdmwwZ2pFVUxXUUZRbk16b2N4dmpPTkR1N1gtQUFMMmpXZWswMU1MekRCMDV1TGZjdllNSjg2ekt3UllBNzRMTHZlMA?oc=5",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWVYNlprdEd0V0dEbnBMaGZDR1ZTQzRIcV9DY3FmX25iTHJfUDJpQjdobXRzekg1cjAxSlM4Nl81bHlqSHd1U182Y0pNSGo0ZHc3OHR0bExqNGsyaUZyQU5xdHdFc2kxZ0d2Z3lhdVdReGplcWtnUHhjQlNLVUhWUTcyTTdFcnRSNGJfLUN6TU5hX2o3d1FqYlV0c2JrNHU4dnpLX1lLZUJhZDFKTEdBbzdFNHh6WjFvMi1RdFlR0gHDAUFVX3lxTE5Bd2YtVU9rV3ZHS1BKVVRMcjBwVnVqdVVzcjBWRV9ER25EN3U5VkJRQ1d1ellVZHpFLWZxOUlzYmhzSTZQZEJWVTM4TVRjYVdQR09jRU51TGpDdjFkMVRjcGMtWHhsNzZvUkROYW01ak0td3pJenlVMkpTNFhvTlFGdmwwZ2pFVUxXUUZRbk16b2N4dmpPTkR1N1gtQUFMMmpXZWswMU1MekRCMDV1TGZjdllNSjg2ekt3UllBNzRMTHZlMA?oc=5\" target=\"_blank\">Infor",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.002423+00:00"
     },
     {
       "id": "scan_100410968a2c",
@@ -3119,7 +3189,7 @@
     {
       "id": "scan_3b1f510fe7ca",
       "title": "Cataluña mantiene bajo vigilancia a los tres contactos del caso importado de hantavirus Andes - Gaceta Médica",
-      "title_de": "Katalonien behält die drei Kontaktpersonen des importierten Falls von Andes-Hantavirus unter Beobachtung – Gaceta Médica",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3BsSzRnZDlIX05EemdZekZEOFo3bEtPaFAzVExfZWF2X2I1VnhEeEJGZU45RTVXT1NYLXI5dWR2akJ4TTBzT19iVzg3R2tUZF9mVnBVNG5peS1mV1pXYWcyU2sybG9WV04yd2JMTkxRb2xDMHpERHRTQ3lianI5WGYwN2N5RGJ1b3hwZy1mc0pVcHlEMTRlM1U0MEJ0c0t4Ujd5RS1GcEFidw?oc=5",
       "published": "Fri, 14 Aug 2026 07:00:00 GMT",
       "source": "Google News (ES)",
@@ -3134,7 +3204,7 @@
         "match": "Cataluña"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.502163+00:00"
+      "scanned_at": "2026-12-03T19:54:35.036427+00:00"
     },
     {
       "id": "scan_56f95773b3ef",
@@ -3150,6 +3220,36 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-09-11T11:15:54.740732+00:00"
+    },
+    {
+      "id": "scan_0df6a3ba3f07",
+      "title": "Sanidad vigila seis contactos tras el caso importado de hantavirus Andes - Gaceta Médica",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUI3N29YMVBQeEM4RWlUeTBPOXBORUN1aTktZ2VkNzQ4QTZpQzJQWmVETUROcDdiTkNYMEFmNEtrZzVUNWxTV0lBdTUxUWw0M0VOMC1FTHhJSjFXTnRQQ1lLZG5maE5uWkdBcktENkVxQUZLMFdwZkhNb1Bjcm9QTHN3a2Q2RE1WRkY1UDEyYURCREJzUVFISWVpWmJNOEZEUjh4cnQ4SmNHMmZ3VXJDMXVR?oc=5",
+      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxObUI3N29YMVBQeEM4RWlUeTBPOXBORUN1aTktZ2VkNzQ4QTZpQzJQWmVETUROcDdiTkNYMEFmNEtrZzVUNWxTV0lBdTUxUWw0M0VOMC1FTHhJSjFXTnRQQ1lLZG5maE5uWkdBcktENkVxQUZLMFdwZkhNb1Bjcm9QTHN3a2Q2RE1WRkY1UDEyYURCREJzUVFISWVpWmJNOEZEUjh4cnQ4SmNHMmZ3VXJDMXVR?oc=5\" target=\"_blank\">Sanidad vigila seis contactos tras el caso importado de hantavirus Andes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gaceta Médica</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.019194+00:00"
+    },
+    {
+      "id": "scan_8a4d81d198ca",
+      "title": "Sanidad eleva a seis los contactos en seguimiento por el caso del ciudadano franco-argentino afectado por hantavirus - Infosalus",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdENCakFndkkxcUVjVklKR29ZMFVPUlV3Q2l6TkZMd0NiMkhWS05fR2cxam9sN2FFanpwYkFyUzNhZ21sS2pTN0txRVh2YzhGZGlNWEtMQXBhcE03MFQtMnV5TGlyLUpvanZza2tWZEIwU1N0WWxkeDl6NWdneEpPbzBheVQ5NVVVdWhVQ1hvZ04yaWMyYnd2RUlJVi1uamNRMVFUMnNvVng2NFZKYl96ZzhraWg5YTlkNE5fZ0lzUVpXdjkwOFFYeVFZdHpaSHVOcXlZQXk2MU9RcjRqQU92NndqSXNMRXFHa1plLXZ3?oc=5",
+      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdENCakFndkkxcUVjVklKR29ZMFVPUlV3Q2l6TkZMd0NiMkhWS05fR2cxam9sN2FFanpwYkFyUzNhZ21sS2pTN0txRVh2YzhGZGlNWEtMQXBhcE03MFQtMnV5TGlyLUpvanZza2tWZEIwU1N0WWxkeDl6NWdneEpPbzBheVQ5NVVVdWhVQ1hvZ04yaWMyYnd2RUlJVi1uamNRMVFUMnNvVng2NFZKYl96ZzhraWg5YTlkNE5fZ0lzUVpXdjkwOFFYeVFZdHpaSHVOcXlZQXk2MU9RcjRqQU92NndqSXNMRXFHa1plLXZ3?oc=5\" target=\"_blank\">Sanidad eleva a seis los contactos en seguimiento por el caso del ciudadano franco-argentino afectado por hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infosalus</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.034773+00:00"
     },
     {
       "id": "scan_2a4b88eb2937",
@@ -3185,36 +3285,6 @@
       },
       "safe_signal": false,
       "scanned_at": "2026-12-01T23:33:26.619659+00:00"
-    },
-    {
-      "id": "scan_0df6a3ba3f07",
-      "title": "Sanidad vigila seis contactos tras el caso importado de hantavirus Andes - Gaceta Médica",
-      "title_de": "Gesundheitsbehörde überwacht sechs Kontaktpersonen nach importiertem Fall von Hantavirus Andes – Gaceta Médica",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUI3N29YMVBQeEM4RWlUeTBPOXBORUN1aTktZ2VkNzQ4QTZpQzJQWmVETUROcDdiTkNYMEFmNEtrZzVUNWxTV0lBdTUxUWw0M0VOMC1FTHhJSjFXTnRQQ1lLZG5maE5uWkdBcktENkVxQUZLMFdwZkhNb1Bjcm9QTHN3a2Q2RE1WRkY1UDEyYURCREJzUVFISWVpWmJNOEZEUjh4cnQ4SmNHMmZ3VXJDMXVR?oc=5",
-      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxObUI3N29YMVBQeEM4RWlUeTBPOXBORUN1aTktZ2VkNzQ4QTZpQzJQWmVETUROcDdiTkNYMEFmNEtrZzVUNWxTV0lBdTUxUWw0M0VOMC1FTHhJSjFXTnRQQ1lLZG5maE5uWkdBcktENkVxQUZLMFdwZkhNb1Bjcm9QTHN3a2Q2RE1WRkY1UDEyYURCREJzUVFISWVpWmJNOEZEUjh4cnQ4SmNHMmZ3VXJDMXVR?oc=5\" target=\"_blank\">Sanidad vigila seis contactos tras el caso importado de hantavirus Andes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gaceta Médica</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.491069+00:00"
-    },
-    {
-      "id": "scan_8a4d81d198ca",
-      "title": "Sanidad eleva a seis los contactos en seguimiento por el caso del ciudadano franco-argentino afectado por hantavirus - Infosalus",
-      "title_de": "Gesundheitsbehörde erhöht Zahl der Kontaktpersonen, die im Zusammenhang mit dem Fall des vom Hantavirus betroffenen französisch-argentinischen Staatsbürgers überwacht werden, auf sechs – Infosalus",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdENCakFndkkxcUVjVklKR29ZMFVPUlV3Q2l6TkZMd0NiMkhWS05fR2cxam9sN2FFanpwYkFyUzNhZ21sS2pTN0txRVh2YzhGZGlNWEtMQXBhcE03MFQtMnV5TGlyLUpvanZza2tWZEIwU1N0WWxkeDl6NWdneEpPbzBheVQ5NVVVdWhVQ1hvZ04yaWMyYnd2RUlJVi1uamNRMVFUMnNvVng2NFZKYl96ZzhraWg5YTlkNE5fZ0lzUVpXdjkwOFFYeVFZdHpaSHVOcXlZQXk2MU9RcjRqQU92NndqSXNMRXFHa1plLXZ3?oc=5",
-      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdENCakFndkkxcUVjVklKR29ZMFVPUlV3Q2l6TkZMd0NiMkhWS05fR2cxam9sN2FFanpwYkFyUzNhZ21sS2pTN0txRVh2YzhGZGlNWEtMQXBhcE03MFQtMnV5TGlyLUpvanZza2tWZEIwU1N0WWxkeDl6NWdneEpPbzBheVQ5NVVVdWhVQ1hvZ04yaWMyYnd2RUlJVi1uamNRMVFUMnNvVng2NFZKYl96ZzhraWg5YTlkNE5fZ0lzUVpXdjkwOFFYeVFZdHpaSHVOcXlZQXk2MU9RcjRqQU92NndqSXNMRXFHa1plLXZ3?oc=5\" target=\"_blank\">Sanidad eleva a seis los contactos en seguimiento por el caso del ciudadano franco-argentino afectado por hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infosalus</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.501380+00:00"
     },
     {
       "id": "scan_e3d4b3a6a63b",
@@ -3466,7 +3536,7 @@
     {
       "id": "scan_72eda0b6cfdf",
       "title": "Hantavirus case confirmed: man visited France in July - connexionfrance",
-      "title_de": "Hantavirus-Fall bestätigt: Mann besuchte Frankreich im Juli – connexionfrance",
+      "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDZfUmlPOERCbmI1MGVROFYzVFlCWFd1azRQWXBCUGxwQ29tVUxCaEpkOTlIdDFXVjJOTUl2VEItZWtSZkZfUDMtM1VXbk9iQ19ySjdsczM4WVJYLVZHWHQyVmNpUVA0RzZiYjhZbmduR1hTNzdZaGVzV0xHYm5VWGxhcHVHVGpQRnNhSXVYVXNLYTUzZk5pRFcyNHA?oc=5",
       "published": "Fri, 07 Aug 2026 07:00:00 GMT",
       "source": "Google News (EN)",
@@ -3481,7 +3551,22 @@
         "match": "France"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.933581+00:00"
+      "scanned_at": "2026-12-03T19:54:32.131133+00:00"
+    },
+    {
+      "id": "scan_1a4ca98d74e3",
+      "title": "Aislado en España un turista franco-argentino tras dar positivo en hantavirus Andes - Gaceta Médica",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWdqVHNDMkxNbXlRc0o5U25jTzBmb2RlUTdLek9YN3BhajRyaTdVdm1VaFkwZDZDTTQ4R3ZwUDFvTmxwVnI0NjBMQTdsc0ptQXJ2NzMyTUVhXzJORkFIajJUeC1lRXYxeTRlUHhEQ2RQcUJxcGpITVhVcGFhUGJra0pLTEhRZTNsd1NFd3ZtUVBuQVN1TUdGY2hWLXFZaXMwazBmYkJxcjVPNTFPcVBheUVFYkRyQ3JaeVBvTnQxdng?oc=5",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWdqVHNDMkxNbXlRc0o5U25jTzBmb2RlUTdLek9YN3BhajRyaTdVdm1VaFkwZDZDTTQ4R3ZwUDFvTmxwVnI0NjBMQTdsc0ptQXJ2NzMyTUVhXzJORkFIajJUeC1lRXYxeTRlUHhEQ2RQcUJxcGpITVhVcGFhUGJra0pLTEhRZTNsd1NFd3ZtUVBuQVN1TUdGY2hWLXFZaXMwazBmYkJxcjVPNTFPcVBheUVFYkRyQ3JaeVBvTnQxdng?oc=5\" target=\"_blank\">Aislado en España un turista franco-argentino tras dar positivo en hantavirus Andes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gaceta Médica</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.030741+00:00"
     },
     {
       "id": "scan_581679e01360",
@@ -3532,21 +3617,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-01T23:33:26.615441+00:00"
-    },
-    {
-      "id": "scan_1a4ca98d74e3",
-      "title": "Aislado en España un turista franco-argentino tras dar positivo en hantavirus Andes - Gaceta Médica",
-      "title_de": "Ein französisch-argentinischer Tourist wird in Spanien isoliert, nachdem er positiv auf das Andes-Hantavirus getestet wurde – Gaceta Médica",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWdqVHNDMkxNbXlRc0o5U25jTzBmb2RlUTdLek9YN3BhajRyaTdVdm1VaFkwZDZDTTQ4R3ZwUDFvTmxwVnI0NjBMQTdsc0ptQXJ2NzMyTUVhXzJORkFIajJUeC1lRXYxeTRlUHhEQ2RQcUJxcGpITVhVcGFhUGJra0pLTEhRZTNsd1NFd3ZtUVBuQVN1TUdGY2hWLXFZaXMwazBmYkJxcjVPNTFPcVBheUVFYkRyQ3JaeVBvTnQxdng?oc=5",
-      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWdqVHNDMkxNbXlRc0o5U25jTzBmb2RlUTdLek9YN3BhajRyaTdVdm1VaFkwZDZDTTQ4R3ZwUDFvTmxwVnI0NjBMQTdsc0ptQXJ2NzMyTUVhXzJORkFIajJUeC1lRXYxeTRlUHhEQ2RQcUJxcGpITVhVcGFhUGJra0pLTEhRZTNsd1NFd3ZtUVBuQVN1TUdGY2hWLXFZaXMwazBmYkJxcjVPNTFPcVBheUVFYkRyQ3JaeVBvTnQxdng?oc=5\" target=\"_blank\">Aislado en España un turista franco-argentino tras dar positivo en hantavirus Andes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gaceta Médica</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.498393+00:00"
     },
     {
       "id": "scan_6a3a8d647cd4",
@@ -3701,7 +3771,92 @@
         "match": "France"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.914235+00:00"
+      "scanned_at": "2026-12-03T19:54:32.129629+00:00"
+    },
+    {
+      "id": "scan_68f2b2e122a6",
+      "title": "Hantavirus detected in France tourist now isolated in Spain - The Straits Times",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ19CT05oODR1cDVXSm81M0w4S1FNblh4cy0yUmplX2M3ODNIMVBTRlFQMzhReUltZkhtbk0tZTZ6TkVLeDNSRzRNMUE4aTNPVzRUdHlLTG1tbEFBM0dwQnVrWnRHX1llZ0hpUnpXTk5NVG5wNEVva3R4ajdXYjNQU1lvSUxVNkdKSzRldlk0THFJeEJfQXllSjlYdE5pYXpzZGRn?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ19CT05oODR1cDVXSm81M0w4S1FNblh4cy0yUmplX2M3ODNIMVBTRlFQMzhReUltZkhtbk0tZTZ6TkVLeDNSRzRNMUE4aTNPVzRUdHlLTG1tbEFBM0dwQnVrWnRHX1llZ0hpUnpXTk5NVG5wNEVva3R4ajdXYjNQU1lvSUxVNkdKSzRldlk0THFJeEJfQXllSjlYdE5pYXpzZGRn?oc=5\" target=\"_blank\">Hantavirus detected in France tourist now isolated in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "France",
+        "lat": 46.23,
+        "lng": 2.21,
+        "match": "France"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:32.147684+00:00"
+    },
+    {
+      "id": "scan_d365e8c5e08c",
+      "title": "Hantavirus: Tourist nach Aufenthalt in Frankreich positiv auf Hantavirus getestet - DIE ZEIT",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckxPVXJEbXhlLUtqMkRHZWNzUnA0Q1RqaW1jS2JEclJYRDRJS205TWNzMW1URFVjN2lFd2RCYlBuN3FHNzE4ZlllaTZUQktIMkFSM0l3RWxxSC1OWmhjU1lvNjh3cThPZ1RzaC1hcERvR0dydGZUX0xmME52T3ptVzBOcVZ6V0JuVGpyODNMMzBUWEZkazBuN3dR?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (DE)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQckxPVXJEbXhlLUtqMkRHZWNzUnA0Q1RqaW1jS2JEclJYRDRJS205TWNzMW1URFVjN2lFd2RCYlBuN3FHNzE4ZlllaTZUQktIMkFSM0l3RWxxSC1OWmhjU1lvNjh3cThPZ1RzaC1hcERvR0dydGZUX0xmME52T3ptVzBOcVZ6V0JuVGpyODNMMzBUWEZkazBuN3dR?oc=5\" target=\"_blank\">Hantavirus: Tourist nach Aufenthalt in Frankreich positiv auf Hantavirus getestet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIE ZEIT</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "France",
+        "lat": 46.23,
+        "lng": 2.21,
+        "match": "Frankreich"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:33.864858+00:00"
+    },
+    {
+      "id": "scan_a8e8db032141",
+      "title": "Un turista franco-argentino da positivo de hantavirus - Página|12",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUh2bndQTW93OFZjb0hWajhzLTh5WWxQdGtSWUlsY3U3UVEwMHpBcC10MVhmb3ZoeUNsekpPX3d1NDlqVk1EOFVCanpSRm9uUmZfU28zMy1SS3lLeHJMejRWcUlZUFh0ZXRaUndyNThxYXc1aEY3NktiMERpS21TLUdYVmxnNmJ1XzJxTG9zRXpubzdWekctTQ?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUh2bndQTW93OFZjb0hWajhzLTh5WWxQdGtSWUlsY3U3UVEwMHpBcC10MVhmb3ZoeUNsekpPX3d1NDlqVk1EOFVCanpSRm9uUmZfU28zMy1SS3lLeHJMejRWcUlZUFh0ZXRaUndyNThxYXc1aEY3NktiMERpS21TLUdYVmxnNmJ1XzJxTG9zRXpubzdWekctTQ?oc=5\" target=\"_blank\">Un turista franco-argentino da positivo de hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Página|12</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.003356+00:00"
+    },
+    {
+      "id": "scan_113ce9cdc081",
+      "title": "Un ciudadano franco-argentino da positivo en hantavirus tras un viaje por Francia a finales de julio: se encuentra “aislado con su familia en España” - Infobae",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ2pTU2JZYUN5VkMzOHNOSGhPbTh4eVkwbUFsWXdNUnJVd0RTcVB1Q29lc0VHZ2QxWW9BYUtmbWFHUUU3LXphRUFIOFZmS19wdlR1ZHk2QkZ3RHctTUs2aDhBazBJTGRZeWNxcEF4dHpqWEJRbUNNRUpGOEVhMGNHN0RlUlJGTHA0TEV0M053ZGNhS2RHakpQNHd4cVlUYzAtbXVBSGFtZUxGdEJ3RGJHNDh4bDh5UWtLOHAwTkN2a1FKQWNRaVZScUN2akF0emNKN1Q5dFBCV2QwcFByYWVKZHNJbGRXeEw0TG1vZlF30gGIAkFVX3lxTE55ZmlMRjBpM1ZGcG1qbEVmZFNST3RUMUFjRS1UUV91cVJIbkJhOHZ5Mk82cEJtVmZ6TldRTDVqc0F3djJBUFZiZWxRcmxiSUVsekxjNGZQWGtmNGpoaHFCUVVUTE5LNnZXMDU1SzVBZS1MQUdrdjNJdDh1SV9ESG5RRzU4QUQ5M3htaVJUeXI1SEN1OG5nMHN6Q2k2ZElzQTB0dzFjWml6SGZmYl9aOS1pYmI3ZFVPSWh6ck5qWEQtMG03YmZEWUEyb2N5MFN1dW9vQm1IR3NSN0VBUXJvVWUwZlFGdXB3SkptNU5aLWFIdGlrNVQwR2dlN3ZmdWczQ1ZMZHFsOEVmYw?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ2pTU2JZYUN5VkMzOHNOSGhPbTh4eVkwbUFsWXdNUnJVd0RTcVB1Q29lc0VHZ2QxWW9BYUtmbWFHUUU3LXphRUFIOFZmS19wdlR1ZHk2QkZ3RHctTUs2aDhBazBJTGRZeWNxcEF4dHpqWEJRbUNNRUpGOEVhMGNHN0RlUlJGTHA0TEV0M053ZGNhS2RHakpQNHd4cVlUYzAtbXVBSGFtZUxGdEJ3RGJHNDh4bDh5UWtLOHAwTkN2a1FKQWNRaVZScUN2akF0emNKN1Q5dFBCV2QwcFByYWVKZHNJbGRXeEw0TG1vZlF30gGIAkFVX3lxTE55ZmlMRjBpM1ZGcG1qbEVmZFNST3RUMUFjRS1UUV91cVJIbkJhOHZ5Mk82cEJtVmZ6TldRTDVqc0F3djJBUFZiZWxRcmxiSUVsekxjNGZQWGtmNGpoaHFCUVVUTE5LNnZXMDU1SzVBZS1MQUdrdjNJdDh1SV9ESG5RRzU4QUQ5M3htaVJUeXI1SEN1OG5nMHN6Q2k2ZElzQTB0dzFjWml6SG",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.011315+00:00"
+    },
+    {
+      "id": "scan_2bbdc5d9950b",
+      "title": "Aislado en España con su familia un turista positivo de hantavirus que pasó por Francia - EL PAÍS",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3ZkaEZNU0NydG91N3V1NHh1anBRRG1JVVhORlIwWFd3RVk2RnhyZ3NqbHo2V1BONTJETzJPYXNfS1QwZ2RtdmVQZmJtdnA1TzFDQmgtYnZSa2ZDZ0xYQUdFQlhrOUJyWUl4V1hfSXZtRVR4anBxQ0k5b1JmZ3llaXhGNTZiN3hzS1F5XzIwZUFsTTVSUjVUZHU4X1hXSnh1em5wR1FlcXI3RGp0WW1OMzBJWS1XSnRmaEVWYkRId29IcWwwaml1dTBWa9IB3wFBVV95cUxOQjF3b1pGdkgyc3djam42WEhKUDFrb0kwX3hBb1pKeFZtM2xvaDQ2WHhfRzdwM3lpS1J1bkdYaWQzWFRGNTNzMjM2UGNuQzgxZ2RvVDdyTmtBZVpscmE1LUlZUllDclV2eXRxNWt5RHdQdDJJdHF1TjZEQV92Nm9BSk91eS1NMzRoSFppcVZwd2cweDFiVkt2Mmg1V3BnT1cwZ2RjaUVjSjM4UEpGOThGTFhOQzZLMlJZVzFtRTRBcm5hWmp1X1ljZVlmeGQ4WF82UTBQZmlWQlhCNVJzSjRB?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3ZkaEZNU0NydG91N3V1NHh1anBRRG1JVVhORlIwWFd3RVk2RnhyZ3NqbHo2V1BONTJETzJPYXNfS1QwZ2RtdmVQZmJtdnA1TzFDQmgtYnZSa2ZDZ0xYQUdFQlhrOUJyWUl4V1hfSXZtRVR4anBxQ0k5b1JmZ3llaXhGNTZiN3hzS1F5XzIwZUFsTTVSUjVUZHU4X1hXSnh1em5wR1FlcXI3RGp0WW1OMzBJWS1XSnRmaEVWYkRId29IcWwwaml1dTBWa9IB3wFBVV95cUxOQjF3b1pGdkgyc3djam42WEhKUDFrb0kwX3hBb1pKeFZtM2xvaDQ2WHhfRzdwM3lpS1J1bkdYaWQzWFRGNTNzMjM2UGNuQzgxZ2RvVDdyTmtBZVpscmE1LUlZUllDclV2eXRxNWt5RHdQdDJJdHF1TjZEQV92Nm9BSk91eS1NMzRoSFppcVZwd2cweDFiVkt2Mmg1V3BnT1cwZ2RjaUVjSjM4UEpGOThGTFhOQzZLMlJZVzFtRTRBcm5hWmp1X1ljZVlmeG",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.028000+00:00"
     },
     {
       "id": "scan_07751484440b",
@@ -3716,7 +3871,47 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.551004+00:00"
+      "scanned_at": "2026-12-03T19:54:35.037806+00:00"
+    },
+    {
+      "id": "scan_5b07e37ccf32",
+      "title": "Hantavirus : un touriste ayant transité en France en juillet a été déclaré positif et isolé en Espagne, annonce le ministère de la santé - Le Monde.fr",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVzB1X09SVTN2dUVCMXphTkNQUWtnWnNZdGdFV1NXbS1iS1VsOWw3STB4ZlN3MHc3c0dSUDBSQngtWUYxdE5qdVBKR1VDZWExc3dJd1dGdS1uai1ZcFlnTDRGRGxFUGRUNTJaNmxHTWtpOWg0d2gyM2ttM01ZblhpYzdSaVBENnNlLUJ5Q180UHQwc1lzMGFOaFFnTnotTkNBSXBub1ZZRjF3N1JDSjlpa3lWaF9tTTUzOVlTbTRXUmJhSFJvcnZSY1NUay10b3doenlGLTVGVFRKUlhrcUhrcndjN0xkdTU1WDZZZzA5ZHFLRHdzVWluS0hDUXFhamNMdC1mOEgtYmlWU3VNZV9NT0NLYlJSZGhtZHRiX3BnYkVKcFhpOGhTdA?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (FR)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVzB1X09SVTN2dUVCMXphTkNQUWtnWnNZdGdFV1NXbS1iS1VsOWw3STB4ZlN3MHc3c0dSUDBSQngtWUYxdE5qdVBKR1VDZWExc3dJd1dGdS1uai1ZcFlnTDRGRGxFUGRUNTJaNmxHTWtpOWg0d2gyM2ttM01ZblhpYzdSaVBENnNlLUJ5Q180UHQwc1lzMGFOaFFnTnotTkNBSXBub1ZZRjF3N1JDSjlpa3lWaF9tTTUzOVlTbTRXUmJhSFJvcnZSY1NUay10b3doenlGLTVGVFRKUlhrcUhrcndjN0xkdTU1WDZZZzA5ZHFLRHdzVWluS0hDUXFhamNMdC1mOEgtYmlWU3VNZV9NT0NLYlJSZGhtZHRiX3BnYkVKcFhpOGhTdA?oc=5\" target=\"_blank\">Hantavirus : un touriste ayant transité en France en juillet a été déclaré positif et isolé en Espagne, annonce le ministère de l",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "France",
+        "lat": 46.23,
+        "lng": 2.21,
+        "match": "France"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:36.323633+00:00"
+    },
+    {
+      "id": "scan_b30e4fa93617",
+      "title": "Un cas d'hantavirus détecté chez un touriste ayant séjourné en France en juillet, annonce le ministère de la Santé - franceinfo",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbVlTdElUNVRtYWJCdUF2TG93Si1PLTNhTHIwLTJSelpsNWM2SEFRa01yQkRuMEE3ZUJyVW9OeUlsYkdoWkdJckxCWkJfNl81Y08zbFVhWkNRalpVUUpnRE8xa2V5YUhMUy0ta1Utdl8zV3k3TFQ0U0tOTmdBTkVFN0wwdjAtTzRadndOcV8tVTJwVy04LWpZTjY0WEVQdG91akZoZnhKTFQ0TXdSUXNxaE8ya01nMGZDUUVhR1NIWkVmMngxSnlGeVVwcnZsRDcyOFZwejhKRDNKa2lYY3Jib0hFTDVuWDA2aW85dk1mZmtUUUEybjViN25zMXJmb1Z0aW1GMXEtUnc?oc=5",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News (FR)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbVlTdElUNVRtYWJCdUF2TG93Si1PLTNhTHIwLTJSelpsNWM2SEFRa01yQkRuMEE3ZUJyVW9OeUlsYkdoWkdJckxCWkJfNl81Y08zbFVhWkNRalpVUUpnRE8xa2V5YUhMUy0ta1Utdl8zV3k3TFQ0U0tOTmdBTkVFN0wwdjAtTzRadndOcV8tVTJwVy04LWpZTjY0WEVQdG91akZoZnhKTFQ0TXdSUXNxaE8ya01nMGZDUUVhR1NIWkVmMngxSnlGeVVwcnZsRDcyOFZwejhKRDNKa2lYY3Jib0hFTDVuWDA2aW85dk1mZmtUUUEybjViN25zMXJmb1Z0aW1GMXEtUnc?oc=5\" target=\"_blank\">Un cas d'hantavirus détecté chez un touriste ayant séjourné en France en juillet, annonce le ministère de la Santé</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">franceinfo</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "France",
+        "lat": 46.23,
+        "lng": 2.21,
+        "match": "France"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:36.324756+00:00"
     },
     {
       "id": "scan_18031fbb823e",
@@ -3739,21 +3934,6 @@
       "scanned_at": "2026-12-02T18:30:09.561372+00:00"
     },
     {
-      "id": "scan_a8e8db032141",
-      "title": "Un turista franco-argentino da positivo de hantavirus - Página|12",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUh2bndQTW93OFZjb0hWajhzLTh5WWxQdGtSWUlsY3U3UVEwMHpBcC10MVhmb3ZoeUNsekpPX3d1NDlqVk1EOFVCanpSRm9uUmZfU28zMy1SS3lLeHJMejRWcUlZUFh0ZXRaUndyNThxYXc1aEY3NktiMERpS21TLUdYVmxnNmJ1XzJxTG9zRXpubzdWekctTQ?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUh2bndQTW93OFZjb0hWajhzLTh5WWxQdGtSWUlsY3U3UVEwMHpBcC10MVhmb3ZoeUNsekpPX3d1NDlqVk1EOFVCanpSRm9uUmZfU28zMy1SS3lLeHJMejRWcUlZUFh0ZXRaUndyNThxYXc1aEY3NktiMERpS21TLUdYVmxnNmJ1XzJxTG9zRXpubzdWekctTQ?oc=5\" target=\"_blank\">Un turista franco-argentino da positivo de hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Página|12</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.574708+00:00"
-    },
-    {
       "id": "scan_f32e2ee1ed75",
       "title": "França confirma caso de hantavírus em turista, diagnosticado com cepa Andes - O GLOBO",
       "title_de": "",
@@ -3767,66 +3947,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-02T18:30:10.222927+00:00"
-    },
-    {
-      "id": "scan_5b07e37ccf32",
-      "title": "Hantavirus : un touriste ayant transité en France en juillet a été déclaré positif et isolé en Espagne, annonce le ministère de la santé - Le Monde.fr",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVzB1X09SVTN2dUVCMXphTkNQUWtnWnNZdGdFV1NXbS1iS1VsOWw3STB4ZlN3MHc3c0dSUDBSQngtWUYxdE5qdVBKR1VDZWExc3dJd1dGdS1uai1ZcFlnTDRGRGxFUGRUNTJaNmxHTWtpOWg0d2gyM2ttM01ZblhpYzdSaVBENnNlLUJ5Q180UHQwc1lzMGFOaFFnTnotTkNBSXBub1ZZRjF3N1JDSjlpa3lWaF9tTTUzOVlTbTRXUmJhSFJvcnZSY1NUay10b3doenlGLTVGVFRKUlhrcUhrcndjN0xkdTU1WDZZZzA5ZHFLRHdzVWluS0hDUXFhamNMdC1mOEgtYmlWU3VNZV9NT0NLYlJSZGhtZHRiX3BnYkVKcFhpOGhTdA?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (FR)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVzB1X09SVTN2dUVCMXphTkNQUWtnWnNZdGdFV1NXbS1iS1VsOWw3STB4ZlN3MHc3c0dSUDBSQngtWUYxdE5qdVBKR1VDZWExc3dJd1dGdS1uai1ZcFlnTDRGRGxFUGRUNTJaNmxHTWtpOWg0d2gyM2ttM01ZblhpYzdSaVBENnNlLUJ5Q180UHQwc1lzMGFOaFFnTnotTkNBSXBub1ZZRjF3N1JDSjlpa3lWaF9tTTUzOVlTbTRXUmJhSFJvcnZSY1NUay10b3doenlGLTVGVFRKUlhrcUhrcndjN0xkdTU1WDZZZzA5ZHFLRHdzVWluS0hDUXFhamNMdC1mOEgtYmlWU3VNZV9NT0NLYlJSZGhtZHRiX3BnYkVKcFhpOGhTdA?oc=5\" target=\"_blank\">Hantavirus : un touriste ayant transité en France en juillet a été déclaré positif et isolé en Espagne, annonce le ministère de l",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "France",
-        "lat": 46.23,
-        "lng": 2.21,
-        "match": "France"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:10.561217+00:00"
-    },
-    {
-      "id": "scan_b30e4fa93617",
-      "title": "Un cas d'hantavirus détecté chez un touriste ayant séjourné en France en juillet, annonce le ministère de la Santé - franceinfo",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbVlTdElUNVRtYWJCdUF2TG93Si1PLTNhTHIwLTJSelpsNWM2SEFRa01yQkRuMEE3ZUJyVW9OeUlsYkdoWkdJckxCWkJfNl81Y08zbFVhWkNRalpVUUpnRE8xa2V5YUhMUy0ta1Utdl8zV3k3TFQ0U0tOTmdBTkVFN0wwdjAtTzRadndOcV8tVTJwVy04LWpZTjY0WEVQdG91akZoZnhKTFQ0TXdSUXNxaE8ya01nMGZDUUVhR1NIWkVmMngxSnlGeVVwcnZsRDcyOFZwejhKRDNKa2lYY3Jib0hFTDVuWDA2aW85dk1mZmtUUUEybjViN25zMXJmb1Z0aW1GMXEtUnc?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (FR)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbVlTdElUNVRtYWJCdUF2TG93Si1PLTNhTHIwLTJSelpsNWM2SEFRa01yQkRuMEE3ZUJyVW9OeUlsYkdoWkdJckxCWkJfNl81Y08zbFVhWkNRalpVUUpnRE8xa2V5YUhMUy0ta1Utdl8zV3k3TFQ0U0tOTmdBTkVFN0wwdjAtTzRadndOcV8tVTJwVy04LWpZTjY0WEVQdG91akZoZnhKTFQ0TXdSUXNxaE8ya01nMGZDUUVhR1NIWkVmMngxSnlGeVVwcnZsRDcyOFZwejhKRDNKa2lYY3Jib0hFTDVuWDA2aW85dk1mZmtUUUEybjViN25zMXJmb1Z0aW1GMXEtUnc?oc=5\" target=\"_blank\">Un cas d'hantavirus détecté chez un touriste ayant séjourné en France en juillet, annonce le ministère de la Santé</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">franceinfo</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "France",
-        "lat": 46.23,
-        "lng": 2.21,
-        "match": "France"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:10.562599+00:00"
-    },
-    {
-      "id": "scan_d365e8c5e08c",
-      "title": "Hantavirus: Tourist nach Aufenthalt in Frankreich positiv auf Hantavirus getestet - DIE ZEIT",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckxPVXJEbXhlLUtqMkRHZWNzUnA0Q1RqaW1jS2JEclJYRDRJS205TWNzMW1URFVjN2lFd2RCYlBuN3FHNzE4ZlllaTZUQktIMkFSM0l3RWxxSC1OWmhjU1lvNjh3cThPZ1RzaC1hcERvR0dydGZUX0xmME52T3ptVzBOcVZ6V0JuVGpyODNMMzBUWEZkazBuN3dR?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (DE)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQckxPVXJEbXhlLUtqMkRHZWNzUnA0Q1RqaW1jS2JEclJYRDRJS205TWNzMW1URFVjN2lFd2RCYlBuN3FHNzE4ZlllaTZUQktIMkFSM0l3RWxxSC1OWmhjU1lvNjh3cThPZ1RzaC1hcERvR0dydGZUX0xmME52T3ptVzBOcVZ6V0JuVGpyODNMMzBUWEZkazBuN3dR?oc=5\" target=\"_blank\">Hantavirus: Tourist nach Aufenthalt in Frankreich positiv auf Hantavirus getestet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIE ZEIT</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "France",
-        "lat": 46.23,
-        "lng": 2.21,
-        "match": "Frankreich"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:24.361607+00:00"
     },
     {
       "id": "scan_aacc489f1075",
@@ -3882,36 +4002,6 @@
       },
       "safe_signal": false,
       "scanned_at": "2026-12-01T23:33:26.611198+00:00"
-    },
-    {
-      "id": "scan_113ce9cdc081",
-      "title": "Un ciudadano franco-argentino da positivo en hantavirus tras un viaje por Francia a finales de julio: se encuentra “aislado con su familia en España” - Infobae",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ2pTU2JZYUN5VkMzOHNOSGhPbTh4eVkwbUFsWXdNUnJVd0RTcVB1Q29lc0VHZ2QxWW9BYUtmbWFHUUU3LXphRUFIOFZmS19wdlR1ZHk2QkZ3RHctTUs2aDhBazBJTGRZeWNxcEF4dHpqWEJRbUNNRUpGOEVhMGNHN0RlUlJGTHA0TEV0M053ZGNhS2RHakpQNHd4cVlUYzAtbXVBSGFtZUxGdEJ3RGJHNDh4bDh5UWtLOHAwTkN2a1FKQWNRaVZScUN2akF0emNKN1Q5dFBCV2QwcFByYWVKZHNJbGRXeEw0TG1vZlF30gGIAkFVX3lxTE55ZmlMRjBpM1ZGcG1qbEVmZFNST3RUMUFjRS1UUV91cVJIbkJhOHZ5Mk82cEJtVmZ6TldRTDVqc0F3djJBUFZiZWxRcmxiSUVsekxjNGZQWGtmNGpoaHFCUVVUTE5LNnZXMDU1SzVBZS1MQUdrdjNJdDh1SV9ESG5RRzU4QUQ5M3htaVJUeXI1SEN1OG5nMHN6Q2k2ZElzQTB0dzFjWml6SGZmYl9aOS1pYmI3ZFVPSWh6ck5qWEQtMG03YmZEWUEyb2N5MFN1dW9vQm1IR3NSN0VBUXJvVWUwZlFGdXB3SkptNU5aLWFIdGlrNVQwR2dlN3ZmdWczQ1ZMZHFsOEVmYw?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ2pTU2JZYUN5VkMzOHNOSGhPbTh4eVkwbUFsWXdNUnJVd0RTcVB1Q29lc0VHZ2QxWW9BYUtmbWFHUUU3LXphRUFIOFZmS19wdlR1ZHk2QkZ3RHctTUs2aDhBazBJTGRZeWNxcEF4dHpqWEJRbUNNRUpGOEVhMGNHN0RlUlJGTHA0TEV0M053ZGNhS2RHakpQNHd4cVlUYzAtbXVBSGFtZUxGdEJ3RGJHNDh4bDh5UWtLOHAwTkN2a1FKQWNRaVZScUN2akF0emNKN1Q5dFBCV2QwcFByYWVKZHNJbGRXeEw0TG1vZlF30gGIAkFVX3lxTE55ZmlMRjBpM1ZGcG1qbEVmZFNST3RUMUFjRS1UUV91cVJIbkJhOHZ5Mk82cEJtVmZ6TldRTDVqc0F3djJBUFZiZWxRcmxiSUVsekxjNGZQWGtmNGpoaHFCUVVUTE5LNnZXMDU1SzVBZS1MQUdrdjNJdDh1SV9ESG5RRzU4QUQ5M3htaVJUeXI1SEN1OG5nMHN6Q2k2ZElzQTB0dzFjWml6SG",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.482729+00:00"
-    },
-    {
-      "id": "scan_2bbdc5d9950b",
-      "title": "Aislado en España con su familia un turista positivo de hantavirus que pasó por Francia - EL PAÍS",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3ZkaEZNU0NydG91N3V1NHh1anBRRG1JVVhORlIwWFd3RVk2RnhyZ3NqbHo2V1BONTJETzJPYXNfS1QwZ2RtdmVQZmJtdnA1TzFDQmgtYnZSa2ZDZ0xYQUdFQlhrOUJyWUl4V1hfSXZtRVR4anBxQ0k5b1JmZ3llaXhGNTZiN3hzS1F5XzIwZUFsTTVSUjVUZHU4X1hXSnh1em5wR1FlcXI3RGp0WW1OMzBJWS1XSnRmaEVWYkRId29IcWwwaml1dTBWa9IB3wFBVV95cUxOQjF3b1pGdkgyc3djam42WEhKUDFrb0kwX3hBb1pKeFZtM2xvaDQ2WHhfRzdwM3lpS1J1bkdYaWQzWFRGNTNzMjM2UGNuQzgxZ2RvVDdyTmtBZVpscmE1LUlZUllDclV2eXRxNWt5RHdQdDJJdHF1TjZEQV92Nm9BSk91eS1NMzRoSFppcVZwd2cweDFiVkt2Mmg1V3BnT1cwZ2RjaUVjSjM4UEpGOThGTFhOQzZLMlJZVzFtRTRBcm5hWmp1X1ljZVlmeGQ4WF82UTBQZmlWQlhCNVJzSjRB?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3ZkaEZNU0NydG91N3V1NHh1anBRRG1JVVhORlIwWFd3RVk2RnhyZ3NqbHo2V1BONTJETzJPYXNfS1QwZ2RtdmVQZmJtdnA1TzFDQmgtYnZSa2ZDZ0xYQUdFQlhrOUJyWUl4V1hfSXZtRVR4anBxQ0k5b1JmZ3llaXhGNTZiN3hzS1F5XzIwZUFsTTVSUjVUZHU4X1hXSnh1em5wR1FlcXI3RGp0WW1OMzBJWS1XSnRmaEVWYkRId29IcWwwaml1dTBWa9IB3wFBVV95cUxOQjF3b1pGdkgyc3djam42WEhKUDFrb0kwX3hBb1pKeFZtM2xvaDQ2WHhfRzdwM3lpS1J1bkdYaWQzWFRGNTNzMjM2UGNuQzgxZ2RvVDdyTmtBZVpscmE1LUlZUllDclV2eXRxNWt5RHdQdDJJdHF1TjZEQV92Nm9BSk91eS1NMzRoSFppcVZwd2cweDFiVkt2Mmg1V3BnT1cwZ2RjaUVjSjM4UEpGOThGTFhOQzZLMlJZVzFtRTRBcm5hWmp1X1ljZVlmeG",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.495116+00:00"
     },
     {
       "id": "scan_c175d89a7420",
@@ -4007,26 +4097,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-11-26T00:21:00.983626+00:00"
-    },
-    {
-      "id": "scan_68f2b2e122a6",
-      "title": "Hantavirus detected in France tourist now isolated in Spain - The Straits Times",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ19CT05oODR1cDVXSm81M0w4S1FNblh4cy0yUmplX2M3ODNIMVBTRlFQMzhReUltZkhtbk0tZTZ6TkVLeDNSRzRNMUE4aTNPVzRUdHlLTG1tbEFBM0dwQnVrWnRHX1llZ0hpUnpXTk5NVG5wNEVva3R4ajdXYjNQU1lvSUxVNkdKSzRldlk0THFJeEJfQXllSjlYdE5pYXpzZGRn?oc=5",
-      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ19CT05oODR1cDVXSm81M0w4S1FNblh4cy0yUmplX2M3ODNIMVBTRlFQMzhReUltZkhtbk0tZTZ6TkVLeDNSRzRNMUE4aTNPVzRUdHlLTG1tbEFBM0dwQnVrWnRHX1llZ0hpUnpXTk5NVG5wNEVva3R4ajdXYjNQU1lvSUxVNkdKSzRldlk0THFJeEJfQXllSjlYdE5pYXpzZGRn?oc=5\" target=\"_blank\">Hantavirus detected in France tourist now isolated in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "France",
-        "lat": 46.23,
-        "lng": 2.21,
-        "match": "France"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-11-25T16:10:00.780654+00:00"
     },
     {
       "id": "scan_e1606f5f8eb9",
@@ -4251,7 +4321,7 @@
         "match": "Chile"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.480302+00:00"
+      "scanned_at": "2026-12-03T19:54:35.006376+00:00"
     },
     {
       "id": "scan_6bca3515c4a8",
@@ -4381,7 +4451,7 @@
         "match": "Chile"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.512348+00:00"
+      "scanned_at": "2026-12-03T19:54:35.547714+00:00"
     },
     {
       "id": "scan_1be723843941",
@@ -4484,21 +4554,6 @@
       "scanned_at": "2026-08-04T12:50:32.209535+00:00"
     },
     {
-      "id": "scan_8bf23058dbf2",
-      "title": "¿Se puede transmitir entre personas? Experta entrega seis recomendaciones para prevenir contagio con hantavirus - Teletrece",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVJTNm1zb0pzZnF4b0lHZGVHSlN6OEZPbV9yWUNXVmpZTksxVkw1aURQYUtxSGFxa3NmeWZiS0Yzc0NtWmQ0Sy1HUkpBNVNSQ092LXM0RXpGN3RROTRHd1pBd0hoYnlIQ0pDOFpqeXVXaVZBeWdnXzM1OURud0hhaHZMbUFnZ092R2xaRVp0dVZrTnpGMjg4MUZxcHp4bnFWZ2M2V2NjdkJrTU9nTnc0SzVTSGFpb2FTdGZ3?oc=5",
-      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVJTNm1zb0pzZnF4b0lHZGVHSlN6OEZPbV9yWUNXVmpZTksxVkw1aURQYUtxSGFxa3NmeWZiS0Yzc0NtWmQ0Sy1HUkpBNVNSQ092LXM0RXpGN3RROTRHd1pBd0hoYnlIQ0pDOFpqeXVXaVZBeWdnXzM1OURud0hhaHZMbUFnZ092R2xaRVp0dVZrTnpGMjg4MUZxcHp4bnFWZ2M2V2NjdkJrTU9nTnc0SzVTSGFpb2FTdGZ3?oc=5\" target=\"_blank\">¿Se puede transmitir entre personas? Experta entrega seis recomendaciones para prevenir contagio con hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Teletrece</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.522086+00:00"
-    },
-    {
       "id": "scan_8000f05ad15c",
       "title": "Alerta sanitaria en Chile por hantavirus: cuáles son las nuevas medidas del Ministerio de Salud - Infobae",
       "title_de": "",
@@ -4516,7 +4571,22 @@
         "match": "Chile"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.534633+00:00"
+      "scanned_at": "2026-12-03T19:54:35.004795+00:00"
+    },
+    {
+      "id": "scan_8bf23058dbf2",
+      "title": "¿Se puede transmitir entre personas? Experta entrega seis recomendaciones para prevenir contagio con hantavirus - Teletrece",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVJTNm1zb0pzZnF4b0lHZGVHSlN6OEZPbV9yWUNXVmpZTksxVkw1aURQYUtxSGFxa3NmeWZiS0Yzc0NtWmQ0Sy1HUkpBNVNSQ092LXM0RXpGN3RROTRHd1pBd0hoYnlIQ0pDOFpqeXVXaVZBeWdnXzM1OURud0hhaHZMbUFnZ092R2xaRVp0dVZrTnpGMjg4MUZxcHp4bnFWZ2M2V2NjdkJrTU9nTnc0SzVTSGFpb2FTdGZ3?oc=5",
+      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVJTNm1zb0pzZnF4b0lHZGVHSlN6OEZPbV9yWUNXVmpZTksxVkw1aURQYUtxSGFxa3NmeWZiS0Yzc0NtWmQ0Sy1HUkpBNVNSQ092LXM0RXpGN3RROTRHd1pBd0hoYnlIQ0pDOFpqeXVXaVZBeWdnXzM1OURud0hhaHZMbUFnZ092R2xaRVp0dVZrTnpGMjg4MUZxcHp4bnFWZ2M2V2NjdkJrTU9nTnc0SzVTSGFpb2FTdGZ3?oc=5\" target=\"_blank\">¿Se puede transmitir entre personas? Experta entrega seis recomendaciones para prevenir contagio con hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Teletrece</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-02T18:30:09.522086+00:00"
     },
     {
       "id": "scan_4887f50161ee",
@@ -4659,6 +4729,26 @@
       "scanned_at": "2026-07-29T16:12:36.978229+00:00"
     },
     {
+      "id": "scan_f2bac4d42ee4",
+      "title": "Chile declara por primera vez alerta sanitaria por hantavirus en 13 regiones - EL PAÍS",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlFrX2tUSFljVVEwdGIyRE9WMndSRlNnTk9YR0FuVy1WVVJ4MjhpTFJuMVBiSkwwMC1EUFlyZWhicGlTTVFFZjhsQW4wcXczSFlzYUtPTzcydmFiZUxrcEk2TWpBZFJTeUI0amQ3dE9GMl9pRzd3VEVxaGZWd2FSN2VjVFUwcE9zRlpzV0JmZ0xiNkNrWm5jcDEyV2NJb3dEUll5TXRBbFE2akkyVjg5bkhfb3VHRE1U0gHMAUFVX3lxTE0zNEIzOEVXQzhsSDdubDZPT1FmZjJtOXk0R29MRXVkR2ZmaW5ESFlaN0xjRm9DNE1QMzVaOWlKeWFpb0Q2Z0sxNGhieG5lV1JlZk12WTFzUnhEN1lLTmhEVElqZkhBWWRxU3JWajc4S1lJT0VGRkdOS2RIQl9pZjNNcWpIRXc1LTUyeWFhS0tQRjZ5bzVmX2JFc3hsYzFIa2h5YkszZ2FkcFZoR3h5aWNOcGoxVlo4cFlpX0NCc2EyaDdLdnFPN0IzM01TTw?oc=5",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlFrX2tUSFljVVEwdGIyRE9WMndSRlNnTk9YR0FuVy1WVVJ4MjhpTFJuMVBiSkwwMC1EUFlyZWhicGlTTVFFZjhsQW4wcXczSFlzYUtPTzcydmFiZUxrcEk2TWpBZFJTeUI0amQ3dE9GMl9pRzd3VEVxaGZWd2FSN2VjVFUwcE9zRlpzV0JmZ0xiNkNrWm5jcDEyV2NJb3dEUll5TXRBbFE2akkyVjg5bkhfb3VHRE1U0gHMAUFVX3lxTE0zNEIzOEVXQzhsSDdubDZPT1FmZjJtOXk0R29MRXVkR2ZmaW5ESFlaN0xjRm9DNE1QMzVaOWlKeWFpb0Q2Z0sxNGhieG5lV1JlZk12WTFzUnhEN1lLTmhEVElqZkhBWWRxU3JWajc4S1lJT0VGRkdOS2RIQl9pZjNNcWpIRXc1LTUyeWFhS0tQRjZ5bzVmX2JFc3hsYzFIa2h5YkszZ2FkcFZoR3h5aWNOcGoxVlo4cFlpX0NCc2EyaDdLdnFPN0IzM01TTw?oc=5\" target=\"_blank\">C",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "Chile",
+        "lat": -35.68,
+        "lng": -71.54,
+        "match": "Chile"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.041746+00:00"
+    },
+    {
       "id": "scan_88ad6d376ccb",
       "title": "Ministerio de Salud declara Alerta Sanitaria por hantavirus desde Atacama a Magallanes - Ministerio de Salud de Chile",
       "title_de": "",
@@ -4677,26 +4767,6 @@
       },
       "safe_signal": false,
       "scanned_at": "2026-12-02T18:30:08.766442+00:00"
-    },
-    {
-      "id": "scan_f2bac4d42ee4",
-      "title": "Chile declara por primera vez alerta sanitaria por hantavirus en 13 regiones - EL PAÍS",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlFrX2tUSFljVVEwdGIyRE9WMndSRlNnTk9YR0FuVy1WVVJ4MjhpTFJuMVBiSkwwMC1EUFlyZWhicGlTTVFFZjhsQW4wcXczSFlzYUtPTzcydmFiZUxrcEk2TWpBZFJTeUI0amQ3dE9GMl9pRzd3VEVxaGZWd2FSN2VjVFUwcE9zRlpzV0JmZ0xiNkNrWm5jcDEyV2NJb3dEUll5TXRBbFE2akkyVjg5bkhfb3VHRE1U0gHMAUFVX3lxTE0zNEIzOEVXQzhsSDdubDZPT1FmZjJtOXk0R29MRXVkR2ZmaW5ESFlaN0xjRm9DNE1QMzVaOWlKeWFpb0Q2Z0sxNGhieG5lV1JlZk12WTFzUnhEN1lLTmhEVElqZkhBWWRxU3JWajc4S1lJT0VGRkdOS2RIQl9pZjNNcWpIRXc1LTUyeWFhS0tQRjZ5bzVmX2JFc3hsYzFIa2h5YkszZ2FkcFZoR3h5aWNOcGoxVlo4cFlpX0NCc2EyaDdLdnFPN0IzM01TTw?oc=5",
-      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlFrX2tUSFljVVEwdGIyRE9WMndSRlNnTk9YR0FuVy1WVVJ4MjhpTFJuMVBiSkwwMC1EUFlyZWhicGlTTVFFZjhsQW4wcXczSFlzYUtPTzcydmFiZUxrcEk2TWpBZFJTeUI0amQ3dE9GMl9pRzd3VEVxaGZWd2FSN2VjVFUwcE9zRlpzV0JmZ0xiNkNrWm5jcDEyV2NJb3dEUll5TXRBbFE2akkyVjg5bkhfb3VHRE1U0gHMAUFVX3lxTE0zNEIzOEVXQzhsSDdubDZPT1FmZjJtOXk0R29MRXVkR2ZmaW5ESFlaN0xjRm9DNE1QMzVaOWlKeWFpb0Q2Z0sxNGhieG5lV1JlZk12WTFzUnhEN1lLTmhEVElqZkhBWWRxU3JWajc4S1lJT0VGRkdOS2RIQl9pZjNNcWpIRXc1LTUyeWFhS0tQRjZ5bzVmX2JFc3hsYzFIa2h5YkszZ2FkcFZoR3h5aWNOcGoxVlo4cFlpX0NCc2EyaDdLdnFPN0IzM01TTw?oc=5\" target=\"_blank\">C",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "Chile",
-        "lat": -35.68,
-        "lng": -71.54,
-        "match": "Chile"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.529446+00:00"
     },
     {
       "id": "scan_c0c8e07f30d9",
@@ -4836,7 +4906,7 @@
         "match": "Uruguay"
       },
       "safe_signal": false,
-      "scanned_at": "2026-11-25T16:10:00.779694+00:00"
+      "scanned_at": "2026-12-03T19:54:32.150392+00:00"
     },
     {
       "id": "scan_3c40258e2865",
@@ -4926,7 +4996,22 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.527576+00:00"
+      "scanned_at": "2026-12-03T19:54:35.015518+00:00"
+    },
+    {
+      "id": "scan_a600f36e8112",
+      "title": "Venezuela confirma tres fallecimientos por hantavirus e investiga la muerte de dos sanitarios - Gaceta Médica",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ2R0RHBPQlF3SFNteWlVSnU2X1VMOGRDQThoV2VXckFVbTRhOFpJbmVKNGVlS0NEdjlGWkl3SHZ6MllGYmxrTFhkU3Q1WUZNQVpjOGgyYndBZDhHdjRpWXhNS3RtZktydkVpZnpvV0N5ZHhmQkpoOG5GNmlvNnpLT0MxaVRqUE5EdXBWd3MwLS0xZjRLdkRFcFc0cFNic2VKdXY0V19fdjlkeG03V0FCMFltYXhsTmhzV1dybm9R?oc=5",
+      "published": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ2R0RHBPQlF3SFNteWlVSnU2X1VMOGRDQThoV2VXckFVbTRhOFpJbmVKNGVlS0NEdjlGWkl3SHZ6MllGYmxrTFhkU3Q1WUZNQVpjOGgyYndBZDhHdjRpWXhNS3RtZktydkVpZnpvV0N5ZHhmQkpoOG5GNmlvNnpLT0MxaVRqUE5EdXBWd3MwLS0xZjRLdkRFcFc0cFNic2VKdXY0V19fdjlkeG03V0FCMFltYXhsTmhzV1dybm9R?oc=5\" target=\"_blank\">Venezuela confirma tres fallecimientos por hantavirus e investiga la muerte de dos sanitarios</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gaceta Médica</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.038984+00:00"
     },
     {
       "id": "scan_72209369c1e8",
@@ -4942,21 +5027,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-02T18:30:09.587215+00:00"
-    },
-    {
-      "id": "scan_a600f36e8112",
-      "title": "Venezuela confirma tres fallecimientos por hantavirus e investiga la muerte de dos sanitarios - Gaceta Médica",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ2R0RHBPQlF3SFNteWlVSnU2X1VMOGRDQThoV2VXckFVbTRhOFpJbmVKNGVlS0NEdjlGWkl3SHZ6MllGYmxrTFhkU3Q1WUZNQVpjOGgyYndBZDhHdjRpWXhNS3RtZktydkVpZnpvV0N5ZHhmQkpoOG5GNmlvNnpLT0MxaVRqUE5EdXBWd3MwLS0xZjRLdkRFcFc0cFNic2VKdXY0V19fdjlkeG03V0FCMFltYXhsTmhzV1dybm9R?oc=5",
-      "published": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ2R0RHBPQlF3SFNteWlVSnU2X1VMOGRDQThoV2VXckFVbTRhOFpJbmVKNGVlS0NEdjlGWkl3SHZ6MllGYmxrTFhkU3Q1WUZNQVpjOGgyYndBZDhHdjRpWXhNS3RtZktydkVpZnpvV0N5ZHhmQkpoOG5GNmlvNnpLT0MxaVRqUE5EdXBWd3MwLS0xZjRLdkRFcFc0cFNic2VKdXY0V19fdjlkeG03V0FCMFltYXhsTmhzV1dybm9R?oc=5\" target=\"_blank\">Venezuela confirma tres fallecimientos por hantavirus e investiga la muerte de dos sanitarios</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gaceta Médica</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.504569+00:00"
     },
     {
       "id": "scan_83a83911e8c9",
@@ -5164,56 +5234,6 @@
       "scanned_at": "2026-07-24T21:05:59.192031+00:00"
     },
     {
-      "id": "scan_c5bfd78e7585",
-      "title": "Venezuela registra tres casos de hantavirus - France 24",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW9mdHdEQzVXS3hUM3FZMXhxUkxqbDVMbExKY2dxbjRicmVpVllFWUx4NDFuclJ0MjBRdk1WbG5lWHlYNmswd1VncVFsNmdxZkJUTHgxdHExdlIxdWNkNTFCYzI1bHhhUEhEZzhYOVMxOWxvQzUyRUFiTFhhNnhET2xzTlc1WjVjN3JLTC16M0haMnpBaFNlQ3AxUHlScmJmS2c?oc=5",
-      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW9mdHdEQzVXS3hUM3FZMXhxUkxqbDVMbExKY2dxbjRicmVpVllFWUx4NDFuclJ0MjBRdk1WbG5lWHlYNmswd1VncVFsNmdxZkJUTHgxdHExdlIxdWNkNTFCYzI1bHhhUEhEZzhYOVMxOWxvQzUyRUFiTFhhNnhET2xzTlc1WjVjN3JLTC16M0haMnpBaFNlQ3AxUHlScmJmS2c?oc=5\" target=\"_blank\">Venezuela registra tres casos de hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">France 24</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "France",
-        "lat": 46.23,
-        "lng": 2.21,
-        "match": "France"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.541013+00:00"
-    },
-    {
-      "id": "scan_83e998c89d11",
-      "title": "Venezuela confirma tres fallecimientos por brote de hantavirus: 'Diagnóstico confirmado' - El Tiempo",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWJpTjROMklaY1JGM2pKSHB2YVFMa1NPUl9NdzFLRHVvOTVRTUpjVDRjSXlEbER3UktCQm9vQWtDT0JsWHNva0tZc1V5OWpqaUdaUm55ZGhncDAtWEZGWmxNVDlrUDZub2dNT0hya2RYWmI1WHdBdUFtRU5wQTNRQmlERGlNNnRPZExMT0w1NHIzalhMaGNPdUlNWC1QOHh2dFBFaGtvZWUtNXltU0liNlJjak1sVEM4aU9RdUpQMFRyUVc2aEZvZ1ZnZ2ptdXPSAdQBQVVfeXFMTTZDSUJmOWxhUHRCd0EwbU1hRlVya3BXUDZJeXJvRmRfUTFNM0F0djd4d2pfcVhNVGdJUmFQS3VsUWJ4QUM3d1BwQVEzdTFYQUcyTEY2b2RmRjFDN0o1U2U0akJ0YWRHU1YzZ1VUSlY0bzBibElmdW5UOUZPZjQ3MENMMEJJOEg3RzJHYjRlM3NyZVd1VGlFMU1PZ29JSldEbjlFRU95d1hWZm83NE5pZGJTWkZMT0c5ZFVrMXpXbGNvd0pXU0REeWFzRWZoZ1JNLTVKcWo?oc=5",
-      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWJpTjROMklaY1JGM2pKSHB2YVFMa1NPUl9NdzFLRHVvOTVRTUpjVDRjSXlEbER3UktCQm9vQWtDT0JsWHNva0tZc1V5OWpqaUdaUm55ZGhncDAtWEZGWmxNVDlrUDZub2dNT0hya2RYWmI1WHdBdUFtRU5wQTNRQmlERGlNNnRPZExMT0w1NHIzalhMaGNPdUlNWC1QOHh2dFBFaGtvZWUtNXltU0liNlJjak1sVEM4aU9RdUpQMFRyUVc2aEZvZ1ZnZ2ptdXPSAdQBQVVfeXFMTTZDSUJmOWxhUHRCd0EwbU1hRlVya3BXUDZJeXJvRmRfUTFNM0F0djd4d2pfcVhNVGdJUmFQS3VsUWJ4QUM3d1BwQVEzdTFYQUcyTEY2b2RmRjFDN0o1U2U0akJ0YWRHU1YzZ1VUSlY0bzBibElmdW5UOUZPZjQ3MENMMEJJOEg3RzJHYjRlM3NyZVd1VGlFMU1PZ29JSldEbjlFRU95d1hWZm83NE5pZGJTWkZMT0c5ZFVrMXpXbGNvd0pXU0REeW",
-      "status": "confirmed",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.543134+00:00"
-    },
-    {
-      "id": "scan_8fd5ceb47619",
-      "title": "Venezuela confirmó tres muertes por hantavirus: el comunicado del Ministerio de Salud - Infobae",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHFUaTRCVHFoa01BWTBVZ2trdjMyZnJNaEI5aW9NMVN4T05zcHVFN0g0b0NuT19FV2VHWlp6Q19WOFpIYkE5YVI3dnpLdGFuRDNieWpHanBHUXpEbllXX1ZjRTdMLTYwampqdXRDVXZZMWVMTFpuSGtlZFZ0SWhWLXlLbjRFTThERGFKZzk1Z0hKeTRnUmZaRVJsalp5NlF2dVl6dlpGLTlRTmtIbXUxbnJLMU1KX1ltYUFyQVpkc3ZGR3Ix0gHfAUFVX3lxTE1fcU5hZC01TkFpSFFyN2ZldFpxeDdHQ2hzS19wS3JnTi1OaFZYczRMVFNNREVMT085a0p0cVg2anAwSldCcWZIbE93cGJ6T2dIdVNFWFdOYkM1dk9UVUE2cm9LX3NVZ2FVMDJWTjNaR3JfaDgwejBTUjBfN0xzMDR2VkZRbnJvcm1rU0xYQ2plSmlNSXVaS3czWDRmNk05WnN1ZUNxUXBURmtZaHdoYll5eEluMy1oUTc4alpfWTZrcDBjUFBBV3ZTSkp4V2xkaldFR3JueUhpRkt3dWl3Z2c?oc=5",
-      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHFUaTRCVHFoa01BWTBVZ2trdjMyZnJNaEI5aW9NMVN4T05zcHVFN0g0b0NuT19FV2VHWlp6Q19WOFpIYkE5YVI3dnpLdGFuRDNieWpHanBHUXpEbllXX1ZjRTdMLTYwampqdXRDVXZZMWVMTFpuSGtlZFZ0SWhWLXlLbjRFTThERGFKZzk1Z0hKeTRnUmZaRVJsalp5NlF2dVl6dlpGLTlRTmtIbXUxbnJLMU1KX1ltYUFyQVpkc3ZGR3Ix0gHfAUFVX3lxTE1fcU5hZC01TkFpSFFyN2ZldFpxeDdHQ2hzS19wS3JnTi1OaFZYczRMVFNNREVMT085a0p0cVg2anAwSldCcWZIbE93cGJ6T2dIdVNFWFdOYkM1dk9UVUE2cm9LX3NVZ2FVMDJWTjNaR3JfaDgwejBTUjBfN0xzMDR2VkZRbnJvcm1rU0xYQ2plSmlNSXVaS3czWDRmNk05WnN1ZUNxUXBURmtZaHdoYll5eEluMy1oUTc4alpfWTZrcDBjUFBBV3ZTSkp4V2xkaldFR3",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.545343+00:00"
-    },
-    {
       "id": "scan_4f72c73e44e7",
       "title": "The Ordeal of a 42-Day Hantavirus Quarantine: ‘I Felt Like a Prisoner’ - The New York Times",
       "title_de": "",
@@ -5231,7 +5251,7 @@
         "match": "New York"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:22.615316+00:00"
+      "scanned_at": "2026-12-03T19:54:30.639954+00:00"
     },
     {
       "id": "scan_e2893ce630c9",
@@ -5251,7 +5271,57 @@
         "match": "Buenos Aires"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.480757+00:00"
+      "scanned_at": "2026-12-03T19:54:35.006953+00:00"
+    },
+    {
+      "id": "scan_8fd5ceb47619",
+      "title": "Venezuela confirmó tres muertes por hantavirus: el comunicado del Ministerio de Salud - Infobae",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHFUaTRCVHFoa01BWTBVZ2trdjMyZnJNaEI5aW9NMVN4T05zcHVFN0g0b0NuT19FV2VHWlp6Q19WOFpIYkE5YVI3dnpLdGFuRDNieWpHanBHUXpEbllXX1ZjRTdMLTYwampqdXRDVXZZMWVMTFpuSGtlZFZ0SWhWLXlLbjRFTThERGFKZzk1Z0hKeTRnUmZaRVJsalp5NlF2dVl6dlpGLTlRTmtIbXUxbnJLMU1KX1ltYUFyQVpkc3ZGR3Ix0gHfAUFVX3lxTE1fcU5hZC01TkFpSFFyN2ZldFpxeDdHQ2hzS19wS3JnTi1OaFZYczRMVFNNREVMT085a0p0cVg2anAwSldCcWZIbE93cGJ6T2dIdVNFWFdOYkM1dk9UVUE2cm9LX3NVZ2FVMDJWTjNaR3JfaDgwejBTUjBfN0xzMDR2VkZRbnJvcm1rU0xYQ2plSmlNSXVaS3czWDRmNk05WnN1ZUNxUXBURmtZaHdoYll5eEluMy1oUTc4alpfWTZrcDBjUFBBV3ZTSkp4V2xkaldFR3JueUhpRkt3dWl3Z2c?oc=5",
+      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHFUaTRCVHFoa01BWTBVZ2trdjMyZnJNaEI5aW9NMVN4T05zcHVFN0g0b0NuT19FV2VHWlp6Q19WOFpIYkE5YVI3dnpLdGFuRDNieWpHanBHUXpEbllXX1ZjRTdMLTYwampqdXRDVXZZMWVMTFpuSGtlZFZ0SWhWLXlLbjRFTThERGFKZzk1Z0hKeTRnUmZaRVJsalp5NlF2dVl6dlpGLTlRTmtIbXUxbnJLMU1KX1ltYUFyQVpkc3ZGR3Ix0gHfAUFVX3lxTE1fcU5hZC01TkFpSFFyN2ZldFpxeDdHQ2hzS19wS3JnTi1OaFZYczRMVFNNREVMT085a0p0cVg2anAwSldCcWZIbE93cGJ6T2dIdVNFWFdOYkM1dk9UVUE2cm9LX3NVZ2FVMDJWTjNaR3JfaDgwejBTUjBfN0xzMDR2VkZRbnJvcm1rU0xYQ2plSmlNSXVaS3czWDRmNk05WnN1ZUNxUXBURmtZaHdoYll5eEluMy1oUTc4alpfWTZrcDBjUFBBV3ZTSkp4V2xkaldFR3",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.018118+00:00"
+    },
+    {
+      "id": "scan_c5bfd78e7585",
+      "title": "Venezuela registra tres casos de hantavirus - France 24",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW9mdHdEQzVXS3hUM3FZMXhxUkxqbDVMbExKY2dxbjRicmVpVllFWUx4NDFuclJ0MjBRdk1WbG5lWHlYNmswd1VncVFsNmdxZkJUTHgxdHExdlIxdWNkNTFCYzI1bHhhUEhEZzhYOVMxOWxvQzUyRUFiTFhhNnhET2xzTlc1WjVjN3JLTC16M0haMnpBaFNlQ3AxUHlScmJmS2c?oc=5",
+      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW9mdHdEQzVXS3hUM3FZMXhxUkxqbDVMbExKY2dxbjRicmVpVllFWUx4NDFuclJ0MjBRdk1WbG5lWHlYNmswd1VncVFsNmdxZkJUTHgxdHExdlIxdWNkNTFCYzI1bHhhUEhEZzhYOVMxOWxvQzUyRUFiTFhhNnhET2xzTlc1WjVjN3JLTC16M0haMnpBaFNlQ3AxUHlScmJmS2c?oc=5\" target=\"_blank\">Venezuela registra tres casos de hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">France 24</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "France",
+        "lat": 46.23,
+        "lng": 2.21,
+        "match": "France"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.033378+00:00"
+    },
+    {
+      "id": "scan_83e998c89d11",
+      "title": "Venezuela confirma tres fallecimientos por brote de hantavirus: 'Diagnóstico confirmado' - El Tiempo",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWJpTjROMklaY1JGM2pKSHB2YVFMa1NPUl9NdzFLRHVvOTVRTUpjVDRjSXlEbER3UktCQm9vQWtDT0JsWHNva0tZc1V5OWpqaUdaUm55ZGhncDAtWEZGWmxNVDlrUDZub2dNT0hya2RYWmI1WHdBdUFtRU5wQTNRQmlERGlNNnRPZExMT0w1NHIzalhMaGNPdUlNWC1QOHh2dFBFaGtvZWUtNXltU0liNlJjak1sVEM4aU9RdUpQMFRyUVc2aEZvZ1ZnZ2ptdXPSAdQBQVVfeXFMTTZDSUJmOWxhUHRCd0EwbU1hRlVya3BXUDZJeXJvRmRfUTFNM0F0djd4d2pfcVhNVGdJUmFQS3VsUWJ4QUM3d1BwQVEzdTFYQUcyTEY2b2RmRjFDN0o1U2U0akJ0YWRHU1YzZ1VUSlY0bzBibElmdW5UOUZPZjQ3MENMMEJJOEg3RzJHYjRlM3NyZVd1VGlFMU1PZ29JSldEbjlFRU95d1hWZm83NE5pZGJTWkZMT0c5ZFVrMXpXbGNvd0pXU0REeWFzRWZoZ1JNLTVKcWo?oc=5",
+      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWJpTjROMklaY1JGM2pKSHB2YVFMa1NPUl9NdzFLRHVvOTVRTUpjVDRjSXlEbER3UktCQm9vQWtDT0JsWHNva0tZc1V5OWpqaUdaUm55ZGhncDAtWEZGWmxNVDlrUDZub2dNT0hya2RYWmI1WHdBdUFtRU5wQTNRQmlERGlNNnRPZExMT0w1NHIzalhMaGNPdUlNWC1QOHh2dFBFaGtvZWUtNXltU0liNlJjak1sVEM4aU9RdUpQMFRyUVc2aEZvZ1ZnZ2ptdXPSAdQBQVVfeXFMTTZDSUJmOWxhUHRCd0EwbU1hRlVya3BXUDZJeXJvRmRfUTFNM0F0djd4d2pfcVhNVGdJUmFQS3VsUWJ4QUM3d1BwQVEzdTFYQUcyTEY2b2RmRjFDN0o1U2U0akJ0YWRHU1YzZ1VUSlY0bzBibElmdW5UOUZPZjQ3MENMMEJJOEg3RzJHYjRlM3NyZVd1VGlFMU1PZ29JSldEbjlFRU95d1hWZm83NE5pZGJTWkZMT0c5ZFVrMXpXbGNvd0pXU0REeW",
+      "status": "confirmed",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-02T18:30:09.543134+00:00"
     },
     {
       "id": "scan_d79cb6aa879a",
@@ -5296,7 +5366,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-11-26T08:46:05.311641+00:00"
+      "scanned_at": "2026-12-03T19:54:31.361179+00:00"
     },
     {
       "id": "scan_60fd41192008",
@@ -5376,7 +5446,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.204762+00:00"
+      "scanned_at": "2026-12-03T19:54:30.641906+00:00"
     },
     {
       "id": "scan_c2d79b4d3319",
@@ -5456,7 +5526,7 @@
         "match": "Lyon"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:29:32.096679+00:00"
+      "scanned_at": "2026-12-03T19:54:03.076010+00:00"
     },
     {
       "id": "scan_144db07aba6c",
@@ -5774,6 +5844,21 @@
       "scanned_at": "2026-07-09T12:09:55.871888+00:00"
     },
     {
+      "id": "scan_5d05e85dc889",
+      "title": "Confirmaron el primer caso de Hantavirus del año en Santa Fe: cuáles son las medidas de prevención - Crónica",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeF9KeVI1RW1VTTlKMWJaY0ZaZ21jQ1B4ajVRT1pLRm10c3hVSi1RZDBxeF9rbi1BWlZFQms1Q3BVcmgtWlVOWUNrak45Ui0xaXVUenI0TVktSGFLVkc4aHVpXzlzVGYzb0R5RFhJNWdYY2UwZEpDNXNfOEdObFRCcDFIbW9QTnp4QUxGcjAxTFYxLXJyN0JOT3Vn?oc=5",
+      "published": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeF9KeVI1RW1VTTlKMWJaY0ZaZ21jQ1B4ajVRT1pLRm10c3hVSi1RZDBxeF9rbi1BWlZFQms1Q3BVcmgtWlVOWUNrak45Ui0xaXVUenI0TVktSGFLVkc4aHVpXzlzVGYzb0R5RFhJNWdYY2UwZEpDNXNfOEdObFRCcDFIbW9QTnp4QUxGcjAxTFYxLXJyN0JOT3Vn?oc=5\" target=\"_blank\">Confirmaron el primer caso de Hantavirus del año en Santa Fe: cuáles son las medidas de prevención</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crónica</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.035947+00:00"
+    },
+    {
       "id": "scan_eedf4bd8ee92",
       "title": "La OMS da por cerrado el brote de hantavirus y mantendrá la investigación sobre su origen - Gaceta Médica",
       "title_de": "",
@@ -5787,21 +5872,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-02T18:30:09.553246+00:00"
-    },
-    {
-      "id": "scan_5d05e85dc889",
-      "title": "Confirmaron el primer caso de Hantavirus del año en Santa Fe: cuáles son las medidas de prevención - Crónica",
-      "title_de": "Bestätigung des ersten Falls von Hantavirus des Jahres in Santa Fe: Welche Präventionsmaßnahmen gibt es? – Crónica",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeF9KeVI1RW1VTTlKMWJaY0ZaZ21jQ1B4ajVRT1pLRm10c3hVSi1RZDBxeF9rbi1BWlZFQms1Q3BVcmgtWlVOWUNrak45Ui0xaXVUenI0TVktSGFLVkc4aHVpXzlzVGYzb0R5RFhJNWdYY2UwZEpDNXNfOEdObFRCcDFIbW9QTnp4QUxGcjAxTFYxLXJyN0JOT3Vn?oc=5",
-      "published": "Fri, 03 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeF9KeVI1RW1VTTlKMWJaY0ZaZ21jQ1B4ajVRT1pLRm10c3hVSi1RZDBxeF9rbi1BWlZFQms1Q3BVcmgtWlVOWUNrak45Ui0xaXVUenI0TVktSGFLVkc4aHVpXzlzVGYzb0R5RFhJNWdYY2UwZEpDNXNfOEdObFRCcDFIbW9QTnp4QUxGcjAxTFYxLXJyN0JOT3Vn?oc=5\" target=\"_blank\">Confirmaron el primer caso de Hantavirus del año en Santa Fe: cuáles son las medidas de prevención</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crónica</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-11-04T01:43:53.601011+00:00"
     },
     {
       "id": "scan_a1c3441494d1",
@@ -6096,7 +6166,7 @@
         "match": "GENEVA"
       },
       "safe_signal": true,
-      "scanned_at": "2026-12-02T18:29:34.512893+00:00"
+      "scanned_at": "2026-12-03T19:54:05.186544+00:00"
     },
     {
       "id": "scan_cbd125f38638",
@@ -6881,7 +6951,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.228531+00:00"
+      "scanned_at": "2026-12-03T19:54:32.130487+00:00"
     },
     {
       "id": "scan_732a3809e9a7",
@@ -6896,7 +6966,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:06.923287+00:00"
+      "scanned_at": "2026-12-03T19:54:32.133782+00:00"
     },
     {
       "id": "scan_eac4181ef439",
@@ -6916,7 +6986,7 @@
         "match": "New York"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:07.389116+00:00"
+      "scanned_at": "2026-12-03T19:54:33.123944+00:00"
     },
     {
       "id": "scan_2e642a4ef6f6",
@@ -6931,7 +7001,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:07.708069+00:00"
+      "scanned_at": "2026-12-03T19:54:33.420878+00:00"
     },
     {
       "id": "scan_ae25fe5eaaed",
@@ -6946,7 +7016,22 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:08.763556+00:00"
+      "scanned_at": "2026-12-03T19:54:35.014022+00:00"
+    },
+    {
+      "id": "scan_41bf1ed28976",
+      "title": "Confirman el primer caso de hantavirus en Santa Fe en lo que va de 2026 - La Capital",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3RlVllyR0RBc3QzYXFuV2tKV1A4WElWWFAtaW5JajB5UnpxNGVzeTFGQUxOUlhSampsMUR5b21BRG51YTRtckRHRGV4ckF6WDc2cVBMeFh5cDhIeFlRR1Y5ZFhYTm5mU3g4NlY1V2pFcnpoMUJKM1NiRFpTTjBETU9hTlVEMEtoMzF2ZlhxNUVQcEk3QmtKWjZYODFOcXVqWm9TSlpDX3c3aVNJNURzclFlZ9IBuAFBVV95cUxOS2NXNXJjV3hZbGk3V2pvRE50NFFDVDhZT0xLdHgzR24tVldLdGFIQktEdjhnR09wUjJrR2s5MzRNeXVPeTludTlmY0tmVi11aGFDNERVVjFFQVdad2pRTkRKNWpvSkhvaDRNdWxHRHY5Q1lTTVljTUxqR0NMclBPdXR3emRzY0JxOW5pNnhsTTg4OGdUZm5PVUEwS1MxRW9QTHZyVFRDLVo5MzJGdV9pV0EwTzA0Ml94?oc=5",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "source": "Google News (ES)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3RlVllyR0RBc3QzYXFuV2tKV1A4WElWWFAtaW5JajB5UnpxNGVzeTFGQUxOUlhSampsMUR5b21BRG51YTRtckRHRGV4ckF6WDc2cVBMeFh5cDhIeFlRR1Y5ZFhYTm5mU3g4NlY1V2pFcnpoMUJKM1NiRFpTTjBETU9hTlVEMEtoMzF2ZlhxNUVQcEk3QmtKWjZYODFOcXVqWm9TSlpDX3c3aVNJNURzclFlZ9IBuAFBVV95cUxOS2NXNXJjV3hZbGk3V2pvRE50NFFDVDhZT0xLdHgzR24tVldLdGFIQktEdjhnR09wUjJrR2s5MzRNeXVPeTludTlmY0tmVi11aGFDNERVVjFFQVdad2pRTkRKNWpvSkhvaDRNdWxHRHY5Q1lTTVljTUxqR0NMclBPdXR3emRzY0JxOW5pNnhsTTg4OGdUZm5PVUEwS1MxRW9QTHZyVFRDLVo5MzJGdV9pV0EwTzA0Ml94?oc=5\" target=\"_blank\">Confirman el primer caso de hantavi",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:35.023962+00:00"
     },
     {
       "id": "scan_13fbd30427cc",
@@ -6961,7 +7046,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:09.525939+00:00"
+      "scanned_at": "2026-12-03T19:54:35.040401+00:00"
     },
     {
       "id": "scan_eb3f19f57d08",
@@ -7152,21 +7237,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-12-01T23:33:26.621484+00:00"
-    },
-    {
-      "id": "scan_41bf1ed28976",
-      "title": "Confirman el primer caso de hantavirus en Santa Fe en lo que va de 2026 - La Capital",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3RlVllyR0RBc3QzYXFuV2tKV1A4WElWWFAtaW5JajB5UnpxNGVzeTFGQUxOUlhSampsMUR5b21BRG51YTRtckRHRGV4ckF6WDc2cVBMeFh5cDhIeFlRR1Y5ZFhYTm5mU3g4NlY1V2pFcnpoMUJKM1NiRFpTTjBETU9hTlVEMEtoMzF2ZlhxNUVQcEk3QmtKWjZYODFOcXVqWm9TSlpDX3c3aVNJNURzclFlZ9IBuAFBVV95cUxOS2NXNXJjV3hZbGk3V2pvRE50NFFDVDhZT0xLdHgzR24tVldLdGFIQktEdjhnR09wUjJrR2s5MzRNeXVPeTludTlmY0tmVi11aGFDNERVVjFFQVdad2pRTkRKNWpvSkhvaDRNdWxHRHY5Q1lTTVljTUxqR0NMclBPdXR3emRzY0JxOW5pNnhsTTg4OGdUZm5PVUEwS1MxRW9QTHZyVFRDLVo5MzJGdV9pV0EwTzA0Ml94?oc=5",
-      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3RlVllyR0RBc3QzYXFuV2tKV1A4WElWWFAtaW5JajB5UnpxNGVzeTFGQUxOUlhSampsMUR5b21BRG51YTRtckRHRGV4ckF6WDc2cVBMeFh5cDhIeFlRR1Y5ZFhYTm5mU3g4NlY1V2pFcnpoMUJKM1NiRFpTTjBETU9hTlVEMEtoMzF2ZlhxNUVQcEk3QmtKWjZYODFOcXVqWm9TSlpDX3c3aVNJNURzclFlZ9IBuAFBVV95cUxOS2NXNXJjV3hZbGk3V2pvRE50NFFDVDhZT0xLdHgzR24tVldLdGFIQktEdjhnR09wUjJrR2s5MzRNeXVPeTludTlmY0tmVi11aGFDNERVVjFFQVdad2pRTkRKNWpvSkhvaDRNdWxHRHY5Q1lTTVljTUxqR0NMclBPdXR3emRzY0JxOW5pNnhsTTg4OGdUZm5PVUEwS1MxRW9QTHZyVFRDLVo5MzJGdV9pV0EwTzA0Ml94?oc=5\" target=\"_blank\">Confirman el primer caso de hantavi",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.496682+00:00"
     },
     {
       "id": "scan_78e20728f2fd",
@@ -7823,7 +7893,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.505927+00:00"
+      "scanned_at": "2026-12-03T19:54:35.032737+00:00"
     },
     {
       "id": "scan_ea7d7580cac2",
@@ -7853,7 +7923,7 @@
       "flights": [],
       "geo": null,
       "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:24.489340+00:00"
+      "scanned_at": "2026-12-03T19:54:34.999465+00:00"
     },
     {
       "id": "scan_f2dbd6701297",
@@ -8258,7 +8328,7 @@
         "match": "Buenos Aires"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-01T23:33:22.630677+00:00"
+      "scanned_at": "2026-12-03T19:54:32.149471+00:00"
     },
     {
       "id": "scan_24a60d417ea7",
@@ -9162,23 +9232,73 @@
     },
     {
       "id": "scan_038d00f7c58d",
-      "title": "CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes - The American Journal of Managed Care",
+      "title": "CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes - AJMC",
       "title_de": "",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY01QWXJ3RDZBaDdxM3ZncFVkdFdyWmxUeTRFeTcwWGVqeFJJS0prWldJQnFBTkI3LVFJaFdQcnJpSUpFVHhFNzhrV1h6R25OVU1NU1h4UjNobmxBXzc1Rkg1WUttRDhiakZjSWd4c1ZlNmFjblJ4bHFzWjN0MUxNUXN0NEJlaVJQWVljZTE1NnctQnpl?oc=5",
       "published": "Wed, 24 Jun 2026 07:00:00 GMT",
       "source": "Google News (EN)",
       "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNY01QWXJ3RDZBaDdxM3ZncFVkdFdyWmxUeTRFeTcwWGVqeFJJS0prWldJQnFBTkI3LVFJaFdQcnJpSUpFVHhFNzhrV1h6R25OVU1NU1h4UjNobmxBXzc1Rkg1WUttRDhiakZjSWd4c1ZlNmFjblJ4bHFzWjN0MUxNUXN0NEJlaVJQWVljZTE1NnctQnpl?oc=5\" target=\"_blank\">CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Journal of Managed Care</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNY01QWXJ3RDZBaDdxM3ZncFVkdFdyWmxUeTRFeTcwWGVqeFJJS0prWldJQnFBTkI3LVFJaFdQcnJpSUpFVHhFNzhrV1h6R25OVU1NU1h4UjNobmxBXzc1Rkg1WUttRDhiakZjSWd4c1ZlNmFjblJ4bHFzWjN0MUxNUXN0NEJlaVJQWVljZTE1NnctQnpl?oc=5\" target=\"_blank\">CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AJMC</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:30.611137+00:00"
+    },
+    {
+      "id": "scan_c4d8474e9697",
+      "title": "HHS Successfully Concludes Hantavirus Response Effort; Monitoring Ends with No Positive U.S. Case - HHS.gov",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJaVTd0OUlXd1hjeTl6R204QkhveEczZ2lWbmR5RXZZblVvOGhRN2FITnRRc2lLU1NDbGFnazJCLW9hWnQwTXR2TGx4enRuVk1yejZyb3pTcVZEeFRrMFZGbnRweGx0V1E4eFVfZFd4Y2JiekJIMlFZdVZtSXkzR2E4QmFHdVY0UUtHYUpnV0JfNms?oc=5",
+      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJaVTd0OUlXd1hjeTl6R204QkhveEczZ2lWbmR5RXZZblVvOGhRN2FITnRRc2lLU1NDbGFnazJCLW9hWnQwTXR2TGx4enRuVk1yejZyb3pTcVZEeFRrMFZGbnRweGx0V1E4eFVfZFd4Y2JiekJIMlFZdVZtSXkzR2E4QmFHdVY0UUtHYUpnV0JfNms?oc=5\" target=\"_blank\">HHS Successfully Concludes Hantavirus Response Effort; Monitoring Ends with No Positive U.S. Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HHS.gov</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": null,
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:30.614319+00:00"
+    },
+    {
+      "id": "scan_a0f4f19d1aeb",
+      "title": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship - CIDRAP",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnlfNUl2WnJRZ3Y3UE5CRnNoZnpfNFRDYnI3OV9fMkR0TG9kdVVPcXNQTGRYUkRvYjhRYmpMN3lNZzBYcWM2QTFZaXFfaUpvMkVaNXF0SXJUZFNjQWdvcFA4UjZiajVDR3BOSlpiZGJUOGc4MkpwS1g4bUF1X3FGYkpVZ3ByY01OZVl0YzZYMHhldS1GYkFNbWtlYjdleU5mWlFxYVpxQ3FSZXFSQUs0OHhlRU1vdkJkRzBxbzN3?oc=5",
+      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnlfNUl2WnJRZ3Y3UE5CRnNoZnpfNFRDYnI3OV9fMkR0TG9kdVVPcXNQTGRYUkRvYjhRYmpMN3lNZzBYcWM2QTFZaXFfaUpvMkVaNXF0SXJUZFNjQWdvcFA4UjZiajVDR3BOSlpiZGJUOGc4MkpwS1g4bUF1X3FGYkpVZ3ByY01OZVl0YzZYMHhldS1GYkFNbWtlYjdleU5mWlFxYVpxQ3FSZXFSQUs0OHhlRU1vdkJkRzBxbzN3?oc=5\" target=\"_blank\">International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIDRAP</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "Netherlands",
+        "lat": 52.13,
+        "lng": 5.29,
+        "match": "Dutch"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:30.643805+00:00"
+    },
+    {
+      "id": "scan_956c5e8c1fca",
+      "title": "US public health agency concludes hantavirus response as outbreak eases - Al Jazeera",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHdUT0N4b2ZYbW50bmJTTUdfajBIY1pULXVBTm1KVnNlYXg2RW1oem8tY1BBcmRyME82MFlreFpnVjc2cHhlbGpYVG5GR3VOVmhYejlCM2lnMmRJajBFR0RvOTRrMWk1cXllWnVRRFA1RkNpZzlFOC1TZ0RLN0FwUm4yaFVyaUxHdnBYeU1UcUJlQ0xMTEhHQ0pvR213UzdPZ0cxLUtEN2VJalFMUWZ0QnJR0gG3AUFVX3lxTE9xZDYzelhIT29ScXo1N3JCZ25FZEFmREF6QjBBMXFXMmlQdm1RQ1g2S2xvSFhla0xpRDZEZkRmT2VXTzMtTGdYM09hcG04WkRTdW9hb0dBOWY0TmNMTnNjeTc2VmQycktQQjdWZjV4SHJDTW9TTkIybk90MlBKbjloR3djNXRWUUF3Y0lSTlBfVmh6b0ZKMGwyb2d5aE5Lb2xEcWVvaVRRSjZfMmR1Smp2UWhiMTFNbw?oc=5",
+      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHdUT0N4b2ZYbW50bmJTTUdfajBIY1pULXVBTm1KVnNlYXg2RW1oem8tY1BBcmRyME82MFlreFpnVjc2cHhlbGpYVG5GR3VOVmhYejlCM2lnMmRJajBFR0RvOTRrMWk1cXllWnVRRFA1RkNpZzlFOC1TZ0RLN0FwUm4yaFVyaUxHdnBYeU1UcUJlQ0xMTEhHQ0pvR213UzdPZ0cxLUtEN2VJalFMUWZ0QnJR0gG3AUFVX3lxTE9xZDYzelhIT29ScXo1N3JCZ25FZEFmREF6QjBBMXFXMmlQdm1RQ1g2S2xvSFhla0xpRDZEZkRmT2VXTzMtTGdYM09hcG04WkRTdW9hb0dBOWY0TmNMTnNjeTc2VmQycktQQjdWZjV4SHJDTW9TTkIybk90MlBKbjloR3djNXRWUUF3Y0lSTlBfVmh6b0ZKMGwyb2d5aE5Lb2xEcWVvaVRRSjZfMmR1Smp2UWhiMTFNbw?oc=5\" target=\"_blank\">US public health agency concludes han",
       "status": "suspected",
       "flights": [],
       "geo": {
         "country": "USA",
         "lat": 37.09,
         "lng": -95.71,
-        "match": "American"
+        "match": "US"
       },
       "safe_signal": false,
-      "scanned_at": "2026-12-02T18:30:05.821200+00:00"
+      "scanned_at": "2026-12-03T19:54:32.137903+00:00"
     },
     {
       "id": "scan_4d1ebf1dd94c",
@@ -9271,41 +9391,6 @@
       "scanned_at": "2026-12-01T23:33:22.635554+00:00"
     },
     {
-      "id": "scan_c4d8474e9697",
-      "title": "HHS Successfully Concludes Hantavirus Response Effort; Monitoring Ends with No Positive U.S. Case - HHS.gov",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJaVTd0OUlXd1hjeTl6R204QkhveEczZ2lWbmR5RXZZblVvOGhRN2FITnRRc2lLU1NDbGFnazJCLW9hWnQwTXR2TGx4enRuVk1yejZyb3pTcVZEeFRrMFZGbnRweGx0V1E4eFVfZFd4Y2JiekJIMlFZdVZtSXkzR2E4QmFHdVY0UUtHYUpnV0JfNms?oc=5",
-      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJaVTd0OUlXd1hjeTl6R204QkhveEczZ2lWbmR5RXZZblVvOGhRN2FITnRRc2lLU1NDbGFnazJCLW9hWnQwTXR2TGx4enRuVk1yejZyb3pTcVZEeFRrMFZGbnRweGx0V1E4eFVfZFd4Y2JiekJIMlFZdVZtSXkzR2E4QmFHdVY0UUtHYUpnV0JfNms?oc=5\" target=\"_blank\">HHS Successfully Concludes Hantavirus Response Effort; Monitoring Ends with No Positive U.S. Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HHS.gov</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:20.729836+00:00"
-    },
-    {
-      "id": "scan_a0f4f19d1aeb",
-      "title": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship - CIDRAP",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnlfNUl2WnJRZ3Y3UE5CRnNoZnpfNFRDYnI3OV9fMkR0TG9kdVVPcXNQTGRYUkRvYjhRYmpMN3lNZzBYcWM2QTFZaXFfaUpvMkVaNXF0SXJUZFNjQWdvcFA4UjZiajVDR3BOSlpiZGJUOGc4MkpwS1g4bUF1X3FGYkpVZ3ByY01OZVl0YzZYMHhldS1GYkFNbWtlYjdleU5mWlFxYVpxQ3FSZXFSQUs0OHhlRU1vdkJkRzBxbzN3?oc=5",
-      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnlfNUl2WnJRZ3Y3UE5CRnNoZnpfNFRDYnI3OV9fMkR0TG9kdVVPcXNQTGRYUkRvYjhRYmpMN3lNZzBYcWM2QTFZaXFfaUpvMkVaNXF0SXJUZFNjQWdvcFA4UjZiajVDR3BOSlpiZGJUOGc4MkpwS1g4bUF1X3FGYkpVZ3ByY01OZVl0YzZYMHhldS1GYkFNbWtlYjdleU5mWlFxYVpxQ3FSZXFSQUs0OHhlRU1vdkJkRzBxbzN3?oc=5\" target=\"_blank\">International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIDRAP</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "Netherlands",
-        "lat": 52.13,
-        "lng": 5.29,
-        "match": "Dutch"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-12-01T04:52:20.753091+00:00"
-    },
-    {
       "id": "scan_7d3fdf260de8",
       "title": "US ends hantavirus outbreak response with no answers on draconian quarantines - Ars Technica",
       "title_de": "",
@@ -9339,26 +9424,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-11-28T18:29:42.352263+00:00"
-    },
-    {
-      "id": "scan_956c5e8c1fca",
-      "title": "US public health agency concludes hantavirus response as outbreak eases - Al Jazeera",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHdUT0N4b2ZYbW50bmJTTUdfajBIY1pULXVBTm1KVnNlYXg2RW1oem8tY1BBcmRyME82MFlreFpnVjc2cHhlbGpYVG5GR3VOVmhYejlCM2lnMmRJajBFR0RvOTRrMWk1cXllWnVRRFA1RkNpZzlFOC1TZ0RLN0FwUm4yaFVyaUxHdnBYeU1UcUJlQ0xMTEhHQ0pvR213UzdPZ0cxLUtEN2VJalFMUWZ0QnJR0gG3AUFVX3lxTE9xZDYzelhIT29ScXo1N3JCZ25FZEFmREF6QjBBMXFXMmlQdm1RQ1g2S2xvSFhla0xpRDZEZkRmT2VXTzMtTGdYM09hcG04WkRTdW9hb0dBOWY0TmNMTnNjeTc2VmQycktQQjdWZjV4SHJDTW9TTkIybk90MlBKbjloR3djNXRWUUF3Y0lSTlBfVmh6b0ZKMGwyb2d5aE5Lb2xEcWVvaVRRSjZfMmR1Smp2UWhiMTFNbw?oc=5",
-      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHdUT0N4b2ZYbW50bmJTTUdfajBIY1pULXVBTm1KVnNlYXg2RW1oem8tY1BBcmRyME82MFlreFpnVjc2cHhlbGpYVG5GR3VOVmhYejlCM2lnMmRJajBFR0RvOTRrMWk1cXllWnVRRFA1RkNpZzlFOC1TZ0RLN0FwUm4yaFVyaUxHdnBYeU1UcUJlQ0xMTEhHQ0pvR213UzdPZ0cxLUtEN2VJalFMUWZ0QnJR0gG3AUFVX3lxTE9xZDYzelhIT29ScXo1N3JCZ25FZEFmREF6QjBBMXFXMmlQdm1RQ1g2S2xvSFhla0xpRDZEZkRmT2VXTzMtTGdYM09hcG04WkRTdW9hb0dBOWY0TmNMTnNjeTc2VmQycktQQjdWZjV4SHJDTW9TTkIybk90MlBKbjloR3djNXRWUUF3Y0lSTlBfVmh6b0ZKMGwyb2d5aE5Lb2xEcWVvaVRRSjZfMmR1Smp2UWhiMTFNbw?oc=5\" target=\"_blank\">US public health agency concludes han",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "USA",
-        "lat": 37.09,
-        "lng": -95.71,
-        "match": "US"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-11-25T16:10:00.770366+00:00"
     },
     {
       "id": "scan_5cb7476ea514",
@@ -9721,6 +9786,26 @@
       "scanned_at": "2026-06-25T22:51:23.582736+00:00"
     },
     {
+      "id": "scan_8b6139332ebe",
+      "title": "All US passengers from hantavirus-hit ship return to home states - Reuters",
+      "title_de": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSUlMMmZ6cFQxdGhLYXJVZTZiNTFCQ0xtRThOdi01N2tVYWdab1FLWHM0NEJfdll4NWpOZ24yZjlQbGgzVURyTVg4M2JmNENWenJnV3U1X2dVZ2IwZnlDZF9QRGhtRzJHeXVrcERGTWRfbnRCZVgxR0R1LU9GOGxvVDV3VFlUdVhwWmthMDgzVTJqRjJXVlRYU2FjWV9HTmNETzk1cjRncFZaMWtMOG1lWU82NmFSdExMRVJfLUhMSFd6SjJOeGxZ?oc=5",
+      "published": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "source": "Google News (EN)",
+      "source_weight": 4,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOSUlMMmZ6cFQxdGhLYXJVZTZiNTFCQ0xtRThOdi01N2tVYWdab1FLWHM0NEJfdll4NWpOZ24yZjlQbGgzVURyTVg4M2JmNENWenJnV3U1X2dVZ2IwZnlDZF9QRGhtRzJHeXVrcERGTWRfbnRCZVgxR0R1LU9GOGxvVDV3VFlUdVhwWmthMDgzVTJqRjJXVlRYU2FjWV9HTmNETzk1cjRncFZaMWtMOG1lWU82NmFSdExMRVJfLUhMSFd6SjJOeGxZ?oc=5\" target=\"_blank\">All US passengers from hantavirus-hit ship return to home states</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "status": "suspected",
+      "flights": [],
+      "geo": {
+        "country": "USA",
+        "lat": 37.09,
+        "lng": -95.71,
+        "match": "US"
+      },
+      "safe_signal": false,
+      "scanned_at": "2026-12-03T19:54:32.138931+00:00"
+    },
+    {
       "id": "scan_7eb87a547a7c",
       "title": "Hantavirus quarantine ends for Americans held for six weeks in Nebraska - The Guardian",
       "title_de": "",
@@ -9804,26 +9889,6 @@
       "geo": null,
       "safe_signal": false,
       "scanned_at": "2026-11-26T08:46:08.332620+00:00"
-    },
-    {
-      "id": "scan_8b6139332ebe",
-      "title": "All US passengers from hantavirus-hit ship return to home states - Reuters",
-      "title_de": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSUlMMmZ6cFQxdGhLYXJVZTZiNTFCQ0xtRThOdi01N2tVYWdab1FLWHM0NEJfdll4NWpOZ24yZjlQbGgzVURyTVg4M2JmNENWenJnV3U1X2dVZ2IwZnlDZF9QRGhtRzJHeXVrcERGTWRfbnRCZVgxR0R1LU9GOGxvVDV3VFlUdVhwWmthMDgzVTJqRjJXVlRYU2FjWV9HTmNETzk1cjRncFZaMWtMOG1lWU82NmFSdExMRVJfLUhMSFd6SjJOeGxZ?oc=5",
-      "published": "Tue, 23 Jun 2026 07:00:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOSUlMMmZ6cFQxdGhLYXJVZTZiNTFCQ0xtRThOdi01N2tVYWdab1FLWHM0NEJfdll4NWpOZ24yZjlQbGgzVURyTVg4M2JmNENWenJnV3U1X2dVZ2IwZnlDZF9QRGhtRzJHeXVrcERGTWRfbnRCZVgxR0R1LU9GOGxvVDV3VFlUdVhwWmthMDgzVTJqRjJXVlRYU2FjWV9HTmNETzk1cjRncFZaMWtMOG1lWU82NmFSdExMRVJfLUhMSFd6SjJOeGxZ?oc=5\" target=\"_blank\">All US passengers from hantavirus-hit ship return to home states</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "USA",
-        "lat": 37.09,
-        "lng": -95.71,
-        "match": "US"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-11-25T16:10:00.771765+00:00"
     },
     {
       "id": "scan_34544bc209eb",
@@ -9984,71 +10049,6 @@
       },
       "safe_signal": false,
       "scanned_at": "2026-06-27T22:42:18.719581+00:00"
-    },
-    {
-      "id": "scan_707a989c5e38",
-      "title": "New Zealander onboard cruise ship during deadly hantavirus outbreak finally heading home - RNZ",
-      "title_de": "Neuseeländer an Bord eines Kreuzfahrtschiffes während des tödlichen Hantavirus-Ausbruchs auf dem Weg nach Hause - RNZ",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmFzeFpBSUhNQ3p3UE05STBuNmc0emFwWFc5VUViTzRQMzFyX3p6dllkaktKcGN3UmFsaUt4V3Y5c0xhbjc2X1lXWHg3OXozVlRmb0RFVXRoa19pSVN6MklJcThBVWtKS0FIdUVKNkRnek40TWd4OFdqNmdYVzJOcVlaNFM3NFFQY3IwMHNDWkUzanViN2tUZkNKTkRpVGNHMXJkSWhydDl3RU5vYlpqRVJQQkpEUXMydExJMk5abkJFMms5dDhyYQ?oc=5",
-      "published": "Tue, 23 Jun 2026 00:53:21 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 5,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmFzeFpBSUhNQ3p3UE05STBuNmc0emFwWFc5VUViTzRQMzFyX3p6dllkaktKcGN3UmFsaUt4V3Y5c0xhbjc2X1lXWHg3OXozVlRmb0RFVXRoa19pSVN6MklJcThBVWtKS0FIdUVKNkRnek40TWd4OFdqNmdYVzJOcVlaNFM3NFFQY3IwMHNDWkUzanViN2tUZkNKTkRpVGNHMXJkSWhydDl3RU5vYlpqRVJQQkpEUXMydExJMk5abkJFMms5dDhyYQ?oc=5\" target=\"_blank\">New Zealander onboard cruise ship during deadly hantavirus outbreak finally heading home</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RNZ</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-06-23T15:35:50.706845+00:00"
-    },
-    {
-      "id": "scan_a9a0e3c7d066",
-      "title": "Hantavirus quarantine monitoring ends for M/V Hondius passengers at UNMC - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "title_de": "Die Quarantäneüberwachung auf das Hantavirus für die Passagiere der M/V Hondius im UNMC endet – KOLN | Lokale Nachrichten, Wetter, Sport in Nebraska | Lincoln, NE",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjRRUTJrN081bDk4eUdmaHg3SmlfUC16dnFMWjBhQzNEVzlsWHI5emlCa1ZIYU5XMS1CTFljWWpBZmRrdDRGQ1pVNXBFNnlpRzRyTmdMbXJYU2tPV1FUVjdfdDIxaTd5YkRHQ2RVcUJSeHZFRUVjRzN0Y2V3Rnd0OFB2NG5BY2JCSTVlZWxGZGVtUGNSQmRWdkJoUmxsU1c4QkI3TE9lV0Vfdw?oc=5",
-      "published": "Tue, 23 Jun 2026 00:50:00 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 5,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjRRUTJrN081bDk4eUdmaHg3SmlfUC16dnFMWjBhQzNEVzlsWHI5emlCa1ZIYU5XMS1CTFljWWpBZmRrdDRGQ1pVNXBFNnlpRzRyTmdMbXJYU2tPV1FUVjdfdDIxaTd5YkRHQ2RVcUJSeHZFRUVjRzN0Y2V3Rnd0OFB2NG5BY2JCSTVlZWxGZGVtUGNSQmRWdkJoUmxsU1c4QkI3TE9lV0Vfdw?oc=5\" target=\"_blank\">Hantavirus quarantine monitoring ends for M/V Hondius passengers at UNMC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": {
-        "country": "USA",
-        "lat": 41.49,
-        "lng": -99.9,
-        "match": "Nebraska"
-      },
-      "safe_signal": false,
-      "scanned_at": "2026-06-29T16:09:07.203706+00:00"
-    },
-    {
-      "id": "scan_225e34dbfaf8",
-      "title": "Autoridades sanitarias de EU concluyen cuarentena de 8 pasajeros expuestos a brote de hantavirus - lineadirectaportal.com",
-      "title_de": "Gesundheitsbehörden der EU beenden Quarantäne von 8 Passagieren, die dem Ausbruch des Hantavirus ausgesetzt waren – lineadirectaportal.com",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTGIxQ3h2eUg0SHp4VVk1MHJsTWVxdktnZVlmVWcxNll1ak9OVHFEOWdKSXBTV25EUWFHYkJJM0N3VnNaMGVuS0dqR1lYamt0TENuU3BZSEtXRzNwa3IzQ1BETk1pdlVLbm9ycS1wRVBDOEcxb1RrWnhnWW5XYmdEYlJjRzZIZkZzUmNyOWNUZHJSV1gyX3JwNDRwa0JBWVlnZ1RhLXBEUWF6WG9pWVpnWWRWd1VLcUVlVmdQc25PMlhBUGlUSkx0Nk1DN3dSVGk5VGpFSjBHdTBXWjhyVURxZXl2R1RrM3FEZ2t2YUdtNzFrbjg?oc=5",
-      "published": "Tue, 23 Jun 2026 00:25:31 GMT",
-      "source": "Google News (ES)",
-      "source_weight": 4,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTGIxQ3h2eUg0SHp4VVk1MHJsTWVxdktnZVlmVWcxNll1ak9OVHFEOWdKSXBTV25EUWFHYkJJM0N3VnNaMGVuS0dqR1lYamt0TENuU3BZSEtXRzNwa3IzQ1BETk1pdlVLbm9ycS1wRVBDOEcxb1RrWnhnWW5XYmdEYlJjRzZIZkZzUmNyOWNUZHJSV1gyX3JwNDRwa0JBWVlnZ1RhLXBEUWF6WG9pWVpnWWRWd1VLcUVlVmdQc25PMlhBUGlUSkx0Nk1DN3dSVGk5VGpFSjBHdTBXWjhyVURxZXl2R1RrM3FEZ2t2YUdtNzFrbjg?oc=5\" target=\"_blank\">Autoridades sanitarias de EU concluyen cuarentena de 8 pasajeros expuestos a brote de hantavirus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">lineadirectaportal.com</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-06-25T19:25:31.476951+00:00"
-    },
-    {
-      "id": "scan_4c124cc46845",
-      "title": "Quarantine ends for all 18 Americans exposed to hantavirus on cruise ship - KVIA",
-      "title_de": "Die Quarantäne endet für alle 18 Amerikaner, die auf Kreuzfahrtschiffen dem Hantavirus ausgesetzt sind - KVIA",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGZ3cjNfYjhjbEdTeklOLUtmeV94XzZiYVBpVDUtT09CQ1ZJVWJ4WV9Ebm5UYTB2eGlBN3BUWXc1YW91ZEwzbUVtbUN6MzNQdS1JMTgxRmV1TTlNQ3h1MkpGRVM5VU1rLWRkRlFRMlRWU0NEZE1qdEpnTFNNenVWdGNjTnFIdTFqb3Y2YWJPcmVCVzVCZVVaNGFsck5WXzBMaHNvUg?oc=5",
-      "published": "Tue, 23 Jun 2026 00:23:09 GMT",
-      "source": "Google News (EN)",
-      "source_weight": 5,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGZ3cjNfYjhjbEdTeklOLUtmeV94XzZiYVBpVDUtT09CQ1ZJVWJ4WV9Ebm5UYTB2eGlBN3BUWXc1YW91ZEwzbUVtbUN6MzNQdS1JMTgxRmV1TTlNQ3h1MkpGRVM5VU1rLWRkRlFRMlRWU0NEZE1qdEpnTFNNenVWdGNjTnFIdTFqb3Y2YWJPcmVCVzVCZVVaNGFsck5WXzBMaHNvUg?oc=5\" target=\"_blank\">Quarantine ends for all 18 Americans exposed to hantavirus on cruise ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KVIA</font>",
-      "status": "suspected",
-      "flights": [],
-      "geo": null,
-      "safe_signal": false,
-      "scanned_at": "2026-06-23T09:43:51.176944+00:00"
     }
   ]
 }
