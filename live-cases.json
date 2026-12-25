@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-25T00:25:16.192970+00:00",
+  "scanned_at": "2026-12-25T06:47:35.547059+00:00",
   "total": 25,
   "cases": [
     {
@@ -46,6 +46,12 @@
           "source": "Google News (EN)",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQUZQY2NZYVdYZjA2U3ZEMHl0WURNcUhETi1nTmJNT21lYjV0S0JHMk9zYWNYRkpqRmJJcnR6Y2VCNUJQdUoxRUVUd0FyVnlVQkd6aU00em15TV82NzdiTDQ0R3ZWb3A4a3c4NF9ueklRNUdCU2ZrUWlIMnlUaU1vUzlzS3V3SUJrR2NYTHA5OWdVYU9wYW4xQ1NKelkyRmhCQ1h0NXh4YWx4Rmt6NC02clJaaWltR05nWURlSWw2Q1MwZHM4bkNwY3dDYW15dXJLX0E?oc=5",
           "title": "Lab in a Bag: How we took diagnostics to the other side of the world during the hantavirus outbreak - GOV.UK blogs",
+          "weight": 4
+        },
+        {
+          "source": "Google News (EN)",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenluQ21BemRjS3hrOTZKaGJhY0FYdDkwaG1xeDIxaUtsUzIzYWp0RkpqQWFZUHQzcTFINmRRdG5CaFNya2dBNXJnOTF4aDdNb2pLNFpnVlJGOWxLLTR3TjJYWmxtU2M1N09ralVzN3c4RUd0Q1ZOLTRJZzFnSTB5X3lXZWstT2tYWkpGZmNLcw?oc=5",
+          "title": "UKHSA update on the hantavirus cruise ship outbreak - GOV.UK",
           "weight": 4
         }
       ],
@@ -147,24 +153,30 @@
       ],
       "confidence": 0.6633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOV1hCdTV5WkxCZnhZTUFFd00tcVd6RnZFNWNDT1ZjaWJWMGduT0ExUjh6Sm95LXVnWDdOZUtEZWJDeEJEUzBJMl9zOF8zaU1fRUhFcTFxQmJuVkw2bFgxYnhmNXdxY0YxUU5GaC1xdlVJNjY0TUxsQkh3WFlFMTFwSmFFNE9tLVpOMDZ1Z3h4RDNkNEh3N3NKYW5Cc2l0MVptQ1lXM0FWdVE4T3ZvamlRam53NF9FU3RqUnJaUEFad0xrSkZ4THFQRXBpbllaNFBDeUkybFNOMTBxUENxbXNTTE14UXVqUkFPbUNaOHFKNGhPT1g0V255U29uYXpVeFhKbkMwbV9aMlMyUzBST0MybkhrUldZQ2hwQ3Rqb0pKeFlJcnJmT1NodA?oc=5\" target=\"_blank\">Hantavirus : 45 personnes pla",
-      "scanned_at": "2026-12-25T00:24:44.582792+00:00"
+      "scanned_at": "2026-12-25T06:46:58.759040+00:00"
     },
     {
-      "id": "cs_5ce5d1001d35",
+      "id": "cs_408e72280ad8",
       "count": 1,
       "status": "suspected",
       "location": {
         "country": "Switzerland",
-        "city": "Geneva",
-        "lat": 46.2,
-        "lng": 6.14
+        "city": "Schweiz",
+        "lat": 46.82,
+        "lng": 8.23
       },
-      "date": "Mon, 18 May 2026 12:33:03 +0000",
+      "date": "Wed, 27 May 2026 07:00:00 GMT",
       "age": null,
       "nationality": null,
       "sex": null,
       "flights": [],
       "sources": [
+        {
+          "source": "Google News (DE)",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hYzh2U00xOXJ6OUVXNFptYTlEcTIycFhNTU8tZG9ZNlNEWktMZUtNVWluTklydlhjRGRBVjljRHdXQjVYczI1VnFySnVoVEQzYkJIRWZhRUtJWm1SbnhKNl9kOA?oc=5",
+          "title": "Eröffnung nach Pfingsten? - Schweizer Medienbericht über Hantavirus-Testzentren ist ein Fake - dpa-factchecking",
+          "weight": 4
+        },
         {
           "source": "ReliefWeb",
           "link": "https://reliefweb.int/report/world/irc-world-health-assembly-close-global-health-equity-gap-worlds-benefit",
@@ -210,7 +222,7 @@
       ],
       "confidence": 0.6633333333333333,
       "clinical_notes": "<div class=\"tag country\">Countries: World, Burundi, Central African Republic, Ethiopia, Nigeria, Papua New Guinea, Somalia, South Sudan, Sudan</div>\n                                      <div class=\"tag source\">Source: International Rescue Committee</div>\n                                                                                              <p>Geneva, Switzerland, May 18, 2026 — As the world faces the largest Ebola outbreak in more than a decade in a region with chronic violence and insta",
-      "scanned_at": "2026-12-25T00:24:13.714026+00:00"
+      "scanned_at": "2026-12-25T06:46:54.967856+00:00"
     },
     {
       "id": "cs_48dc43382c60",
@@ -306,7 +318,7 @@
       ],
       "confidence": 0.58,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTTlGYVNsNEZqcmpGdVM0LU01cGMyZnVpOEN2dUgwb0ZhTmlrbFJJLWFuWTRxZklBaTBPOXhlSnc4ZWdMTzNjR1llZnFZMGczRnBpTm9VYWxZRk84U21ieVIwQk1pb1Y5bllKOFlKZnBDSUV6Mk9POG1uQ1ZiempfOEo5WHN0el84cm1MckFXMGM1SFhrRHd1SE9mVnN2NFBZSEcwUGduc3VBLVFCNk44WENKR3N4YTlsRWdRN1BCSkNLcjlFbUEzQnpXT2p4RG1sZVFIdFppaXRXeC1tdzNwajZsM3J6dE10TlHSAe8BQVVfeXFMUEtFMDJ6cVpPRWhQSjBqU1lYbUlIaktteEpjMWtfZzhGTFJ0ckN4WUV5UUIxWm9ZVF9LTXRtZ1JmSWVNQ2dlVUlJS2FDdXZBRlh4T0xSTG0wZW1Xb0t4YWdJWH",
-      "scanned_at": "2026-12-25T00:24:43.467610+00:00"
+      "scanned_at": "2026-12-25T06:46:57.403024+00:00"
     },
     {
       "id": "cs_db1fd398fd31",
@@ -511,14 +523,14 @@
         },
         {
           "source": "Google News (ES)",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQm9KN3ZMSWhVVGhaeDV3RHlBcFA3ZHVFOGgwVzZFdnhqYXZYOEZRNXdwazk3bkpGdERwVlZwTmNtMmU2SldFQmV5Zy10SzJmTmdWbndnaE5PNHBPR3AxV0dxazY1LUlOVTlQa3piZDQ1bHVRYkl4M2N5Vmx2UlRLdk9rUmZaUHJZZUMtdU9rdzFBRF9uVzQ0ZmRHUm5yT3VBTklyN25lZl90cXN6dXhnckZHa08yRG9Pdy1lUWVPV0Nwd9IB3AFBVV95cUxPcWw0ZzRKZXRVdlFTeHFxcHo5eW1SRHNrQVR6aWpuT29zTHJMWDJEVTRsMjMyQ05weTVpeTJHSHZjdmcyTFQxdVdhSnN2RWRBTVlQS0lCcHk0Xy1TV21BZE9PTmtMdnhDMzJPdVVFMmlJM0dNSXBLOEt1MjJIZHNHQ1p4eU1adXFzakl6dVV5bzN5aHliY2NSYkRDX3d1TGU5SVpXaTdEM0RwdUFiR2wyVHpYeWlVVlp0VTVmN0RtSnhvUEZRQTVhZmxMemtlVVJDQnhGN3BlWWVNampW?oc=5",
-          "title": "Bariloche registra un nuevo caso de hantavirus e investigan el origen del contagio - Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTQ0b1Q2aXhvaGpqNVo0WENwOTA4eER4TUxmS3NiVE5jbDRxd1VDUkpUQy16bnplTnQ3UWdTMFRSUUJSUW5hT0R0V3hTVE1hdkJLdWVkZHlQWkl4RGRfRDB5bl91ZEJFRzdkejdoZjY4bUYwc1ZGdGJqYnNUWEVHWEJ1NW41SDJidFhuVW83R0tyZDBoWTR3X3o4SW9lTFJidmNEcUx4b1hseUhUU1Fpazk2dHZ2MGpzNmU2NnoycWFQRzcwLUg5c1JkZkhwelJRZXJqVThGQ0cwdw?oc=5",
+          "title": "Había visitado Chile y Rosario: confirman un nuevo caso de hantavirus en Bariloche y aíslan a contactos estrechos - La Nación",
           "weight": 4
         },
         {
           "source": "Google News (ES)",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTQ0b1Q2aXhvaGpqNVo0WENwOTA4eER4TUxmS3NiVE5jbDRxd1VDUkpUQy16bnplTnQ3UWdTMFRSUUJSUW5hT0R0V3hTVE1hdkJLdWVkZHlQWkl4RGRfRDB5bl91ZEJFRzdkejdoZjY4bUYwc1ZGdGJqYnNUWEVHWEJ1NW41SDJidFhuVW83R0tyZDBoWTR3X3o4SW9lTFJidmNEcUx4b1hseUhUU1Fpazk2dHZ2MGpzNmU2NnoycWFQRzcwLUg5c1JkZkhwelJRZXJqVThGQ0cwdw?oc=5",
-          "title": "Había visitado Chile y Rosario: confirman un nuevo caso de hantavirus en Bariloche y aíslan a contactos estrechos - La Nación",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQm9KN3ZMSWhVVGhaeDV3RHlBcFA3ZHVFOGgwVzZFdnhqYXZYOEZRNXdwazk3bkpGdERwVlZwTmNtMmU2SldFQmV5Zy10SzJmTmdWbndnaE5PNHBPR3AxV0dxazY1LUlOVTlQa3piZDQ1bHVRYkl4M2N5Vmx2UlRLdk9rUmZaUHJZZUMtdU9rdzFBRF9uVzQ0ZmRHUm5yT3VBTklyN25lZl90cXN6dXhnckZHa08yRG9Pdy1lUWVPV0Nwd9IB3AFBVV95cUxPcWw0ZzRKZXRVdlFTeHFxcHo5eW1SRHNrQVR6aWpuT29zTHJMWDJEVTRsMjMyQ05weTVpeTJHSHZjdmcyTFQxdVdhSnN2RWRBTVlQS0lCcHk0Xy1TV21BZE9PTmtMdnhDMzJPdVVFMmlJM0dNSXBLOEt1MjJIZHNHQ1p4eU1adXFzakl6dVV5bzN5aHliY2NSYkRDX3d1TGU5SVpXaTdEM0RwdUFiR2wyVHpYeWlVVlp0VTVmN0RtSnhvUEZRQTVhZmxMemtlVVJDQnhGN3BlWWVNampW?oc=5",
+          "title": "Bariloche registra un nuevo caso de hantavirus e investigan el origen del contagio - Infobae",
           "weight": 4
         }
       ],
@@ -576,6 +588,12 @@
           "source": "Google News (EN)",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXQySnRrSktDQWV0ajRsdE5PMVdqZHkyWkpKZTE5dnZ3Sm5pX2hGMDNSSnoyTUI5dUhjM3RhWFdXaGRUZjRzV2RORlFpc1laT3kyMnNJd2VjRkpGVFZWaTFvSVcyRHR6X0pqSWxmRDN6MnVxRmJiZGRyWUhNQjg4QUJUaTdZSHpPNnBqVGk1MnhZX0poWUo2NkFDRUZ3dVU?oc=5",
           "title": "Hantavirus self-isolation complete for 34 Canadians, Health Canada says - National - Global News",
+          "weight": 5
+        },
+        {
+          "source": "Google News (EN)",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YSHpwNkd6R094amFTeW1BcG15aDAyOHlGWktETWQ2OXRJS3V4OGJWZDd0QUt2aXk2cVdBbC13S2Nhb0ZidjV0WEUyQ194Y2s2dlc5RXgzMWZBbFN6QWYzbWZ0a2ZOYmpsOWZBQU5CVFcyTXBqM3I0VHlQZw?oc=5",
+          "title": "“MV Hondius” Cruise Ship Will Proceed With Next Voyage 34 Days After Hantavirus Outbreak Passengers Disembarked - Yahoo News Canada",
           "weight": 5
         }
       ],
@@ -737,7 +755,7 @@
       ],
       "confidence": 0.4966666666666667,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9OSWp5cFpoU255a0ZnaWxjWGZfOUE0cXNhR2hQZ3JBeG9zSFExY0JiU2NjWVFicTd6eGY0WllTNWlHRjV2VE1OSlFFZTRYd0JsMS1LMnJBbEl1Q2xGUlBfYW9pcmJQR3pLY3lGdmR5bk5GZjlrZ3c3QTJXUlA3LTg?oc=5\" target=\"_blank\">Tristan da Cunha Government News: Public Notices Regarding the MV Hondius Hantavirus, 6th May 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">tristandc.com</font>",
-      "scanned_at": "2026-12-25T00:24:41.028644+00:00"
+      "scanned_at": "2026-12-25T06:46:54.519040+00:00"
     },
     {
       "id": "cs_a62392d43343",
@@ -965,7 +983,7 @@
       ],
       "confidence": 0.4633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDZfUmlPOERCbmI1MGVROFYzVFlCWFd1azRQWXBCUGxwQ29tVUxCaEpkOTlIdDFXVjJOTUl2VEItZWtSZkZfUDMtM1VXbk9iQ19ySjdsczM4WVJYLVZHWHQyVmNpUVA0RzZiYjhZbmduR1hTNzdZaGVzV0xHYm5VWGxhcHVHVGpQRnNhSXVYVXNLYTUzZk5pRFcyNHA?oc=5\" target=\"_blank\">Rare hantavirus case confirmed after visit to France</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Connexion</font>",
-      "scanned_at": "2026-12-25T00:24:40.312330+00:00"
+      "scanned_at": "2026-12-25T06:46:53.696061+00:00"
     },
     {
       "id": "cs_a667818b8d40",
@@ -1003,8 +1021,8 @@
         },
         {
           "source": "Google News (ES)",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1B3NUdoMUlOLVVpOGFLT2dGYWVNS0xWcnN6LVE1dnNkVVB3MUNpOVR2ZnBycmtfRk84eVdTNm1kZ1BZbXpYR2hNRWtHQ19HYTVCNUNZUlhoaTVzV2d4Vjh4MmZWbnN4bmVia2hfald1WmpQZGFHU0toVnVWeDg1akVGYXp5a1E2TzU3c0FpQm83SW4tSnBzM1JjVDlTdzZYLTVFTHB30gGrAUFVX3lxTFAxZTVIVEhHam9LMXJFOUlSZ1hPdHcxblFKeHN5YlNpLXp2d2ZLWjBGTXlFMXF0NWc2dURvUFdlRG9ab1VpOHk2aEJnSWlQUUJzQVBCcFZqY25jWWRwZnMyLWpZN19nV1o2YVpNcDJ5WDFuRUpNXzBldl9pUFZWSmhTczY3MGIzU0xWWTc4UVp6ZlRnX0JBUlc1V1N2Wmw2TXFZSnpqSTJZaVdObw?oc=5",
-          "title": "OMS declarará el fin del brote de hantavirus el 2 de julio, si no hay más contagios - Diario De México",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY3RVbjRReDZUYVhFXzcxM0dsZWJ5eEJpeVZrejhPZ3FVXzhJZDE0SGU2VUl5X1E3WDlCU29aZFM4NFpLQ3hFeVQwV2R4VjcydkpCbjdpWkhNQ2NqM1FXMk4yRWZBQmhpa1pxRUtKWUN1V1dvMnVZdHJ6dU5DMVVqQURfWGdWRkV2Q3Z1c2RGZ2gtT0IxdEdFVGdJNkJaRUxpRHJaRmtKeGtfOTAwMERMWEFYbXZBdzJIMFhBR2dkMmRaTmfSAd4BQVVfeXFMTzc5YjRFRXNtM2VmRnUtcDczbmVrV0tJYWRDRUtkdURWOV8zNzI3LV9VdUQ1TW9sTWRfWU5vUE1vRGpIS0c5VHVlT09LdjRtbzhZa1IwYVZDcnVvSlB3MjVLbHc1TG9DOXY0dmktMXEyODl0Y0NxMUJueTQwTmQ5NWttYVR1WlMtbjlyTmRTWXZXWm96akprU0RwTlJScmJ0SWxrQWJaVElWWmRCVlRhLXpRanBmaEM3OFI4dlZ1ZllSdkxuYS1hMWlEZk5zM2podzlLSF9DUVVBVnd4NkxB?oc=5",
+          "title": "Hantavirus en México 2026: activan alerta sanitaria aunque no hay casos confirmados - Infobae",
           "weight": 4
         }
       ],
@@ -1037,7 +1055,7 @@
       ],
       "confidence": 0.4633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnR4ZkJ0emJZQ21xNlJsWG9LeUpJV1F5RURtNnRua191WFV6WWN1Wm54aS1YWHJHQ2tfM1QyRFhoVG9pSmx5V1k1SHMyRW1EUi15Uk5Uc2VjNnhYTW1BMXFkSzdwMEtJUS1JQ193TmR1TEl0eWxhYnU5emxvc1lyUmswbTNLMmNqRi1qZVJpbllmM0tLM2MzNFNsQ3cwRHpHcTl3c0Vn?oc=5\" target=\"_blank\">Erster Verdachtsfall auf Hantavirus in Portugal bestätigt sich nicht</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews</font>",
-      "scanned_at": "2026-12-25T00:24:41.838788+00:00"
+      "scanned_at": "2026-12-25T06:46:55.464664+00:00"
     },
     {
       "id": "cs_9766b4224bac",
@@ -1064,7 +1082,7 @@
       ],
       "confidence": 0.4633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1NRLUlYZ29jYkR6SEFBTWZVTE02d2gtR01yTmhTZmFKbEtidzdsV0ZjMmJXcTB2anB3Y1RmNEl0MTRUSkx3Qzl0b2UzVWhOdnNyZDJuYUVXNzlRUGt1TWd0VGE3OWFQeE5ockxUQkU5RXFOVEdjWVc0cGdYZG83ZWZiM2RiV3EyV1o5SnV3?oc=5\" target=\"_blank\">French Hantavirus Patient Is Critically Ill as Outbreak Reaches 11 Cases</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "scanned_at": "2026-12-25T00:24:40.328425+00:00"
+      "scanned_at": "2026-12-25T06:46:53.715624+00:00"
     },
     {
       "id": "cs_72420b519318",
@@ -1097,7 +1115,7 @@
       ],
       "confidence": 0.4633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNEZuSVV5UjdRVlNzY1lYT1B3MnM2RTVPM09XdGRHRFV6MXRDWDdvWEtVUzM4R29nVURtdmt6UzVKZlI2Smw4c0ZEaW5HVjNRMlJ0elkzWmhFMHgtTTdMS0VtbU1PZXZNdXAtV2RfSWwzTGhfWFZKZGNvcFhkMlhWcXdQNXpZVGczLUstSkhkdnlKOXlQZnkwNTlJVGhtU0tnYWhFNGxRaVdNYXM0NlZMMC00ZTNOV1Izb01MTmZBOFZoV3ZiUzBTVjFGNVMtamx2RFB4U3FoeXJKVG5NYi1lUFZSSWV1Ql9Pd0hDZ3JTNk1DM3pVTkHSAYQCQVVfeXFMUDczY3dVM2l1OE96d1VfR2hiM3JyZldHYkJ3Q0d1bG94S1FlZzNFcnBlbUl0eEtfdTh2TUpQUnVkbFFfMDh0N2M2em9mNzZsZHdDZk1FcE",
-      "scanned_at": "2026-12-25T00:24:43.994469+00:00"
+      "scanned_at": "2026-12-25T06:46:58.059964+00:00"
     },
     {
       "id": "cs_2d43915f71f4",
@@ -1124,7 +1142,7 @@
       ],
       "confidence": 0.4633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkxaUkdQa2pnZS02aU5jbmNOaUpaRE50LTFKcVktR2tTWUtJZWpYc2lua1kyX3I2WjIwdnlQTDhPM3VkMnUzZllvYXhFUi1MeDA3NHNOMDZIY3BHMGliTW1JaGduNzN6T0FfRkNGUDd3d091QW52a1VpSE9ZOUhzbVNEYll3QUp6MDJ3OGlqVGtpTHNnMVJpd0ltWDRITFpYdExKWHd3NDBSRElHMi0yWUlIb3pSWDZIZVRneFFSaXBzUUJJMG9mbXdxdG91QQ?oc=5\" target=\"_blank\">Ausbruch auf Kreuzfahrtschiff - WHO bestätigt 6 Hantavirus-Fälle – neuer Verdachtsfall in Spanien</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SRF</font>",
-      "scanned_at": "2026-12-25T00:24:42.188524+00:00"
+      "scanned_at": "2026-12-25T06:46:55.940291+00:00"
     },
     {
       "id": "cs_d992418092e6",
@@ -1151,7 +1169,7 @@
       ],
       "confidence": 0.4633333333333333,
       "clinical_notes": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPSHJRNlZPb29GWDlyZkM1TVJxcXh2clB3ZVVQM1E4MFNJOWtsRkZPdTFGZ3FHdFNBQy1ocXV1ZV96V3BaM0xXeHZ4ekluRDhVTzNxNnBHNnEtY1o3LVlUSlVzcmktam9iM081QXd5cUg5djJRX0ZVMV9LVkU4aDF3XzFYdGhFaWwySTkzNGpKemppckEzMHA4Y3dTbjZTYXRMZGIwQU9LV1JBX25CYVF5LWtn?oc=5\" target=\"_blank\">Schweiz berichtet: Nun auch Hantavirus-Fall an Land bestätigt – Urlauber war zuvor auf Kreuzfahrtschiff</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frankfurter Rundschau</font>",
-      "scanned_at": "2026-12-25T00:24:41.823704+00:00"
+      "scanned_at": "2026-12-25T06:46:55.448625+00:00"
     }
   ]
 }
